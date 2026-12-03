@@ -3236,5 +3236,325 @@
       "title_tokens:african alternatives closure plant seek south stakeholders tyre tyrepress",
       "url:https://tyrepress.com/2026/11/south-african-stakeholders-seek-alternatives-to-continental-tyre-plant-closure"
     ]
+  },
+  {
+    "article_url": "https://www.ad-hoc-news.de/boerse/news/vorboerse/continental-stock-production-halt-eur-71-78-up-0-31-prozent-before-xetra/70601119",
+    "title": "Continental stock: production halt; EUR 71.78, up 0.31% before Xetra",
+    "source_name": "AD HOC NEWS",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people",
+      "company"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental stock: production halt; EUR 71.78, up 0.31% before Xetra AD HOC NEWS Continental has halted tire production at its Gqeberha plant, putting about 950 jobs at risk. On Xet",
+    "summary_de": "",
+    "article_text": "Continental has halted tire production at its Gqeberha plant, putting about 950 jobs at risk. On Xet",
+    "published_at": "2026-12-03T07:20:48+00:00",
+    "sent_at": "2026-12-03T08:34:44.137280+00:00",
+    "message_id": 166,
+    "dedup_keys": [
+      "title:continental stock production halt eur 71 78 up 0 31 before xetra",
+      "title_tokens:before halt production stock xetra",
+      "url:https://ad-hoc-news.de/boerse/news/vorboerse/continental-stock-production-halt-eur-71-78-up-0-31-prozent-before-xetra/70601119"
+    ]
+  },
+  {
+    "article_url": "https://dealerfloor.co.za/industry-news/continentals-proposed-plant-closure-raises-questions",
+    "title": "Continental's proposed plant closure raises questions | Dealerfloor",
+    "source_name": "Dealerfloor",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Continental's proposed plant closure raises questions Dealerfloor Continental's consideration of ending tyre production at its Gqeberha factory has placed the future of local tyre manufacturing under renewed scrutiny.",
+    "summary_de": "",
+    "article_text": "Continental's consideration of ending tyre production at its Gqeberha factory has placed the future of local tyre manufacturing under renewed scrutiny.",
+    "published_at": "2026-11-25T10:09:00+00:00",
+    "sent_at": "2026-12-03T08:34:50.206586+00:00",
+    "message_id": 167,
+    "dedup_keys": [
+      "title:continental's proposed plant closure raises questions dealerfloor",
+      "title_tokens:closure dealerfloor plant proposed questions raises",
+      "url:https://dealerfloor.co.za/industry-news/continentals-proposed-plant-closure-raises-questions"
+    ]
+  },
+  {
+    "article_url": "https://www.engineeringnews.co.za/article/aidc-eastern-cape-seeks-urgent-talks-on-continental-tyre-plant-closure-2026-11-24",
+    "title": "AIDC Eastern Cape seeks urgent talks on Continental tyre plant closure",
+    "source_name": "Engineering News",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "AIDC Eastern Cape seeks urgent talks on Continental tyre plant closure Engineering News The Automotive Industry Development Centre Eastern Cape (AIDC-EC) says it will invite tyre maker Continental, organised labour, the Department of Trade, Industry and Competition (dtic), the Eastern Cape government, Nelson Mandela Bay municipality, the Industrial Development Corporation and key tyre customers to a meeting within the next 14 days to discuss the imminent closure of the Continental tyre plant in Gqeberha, in the Eastern Cape. The State-owned body says it intends to “lead the work…to develop costed alternatives within 60 days for consideration by the parties”.",
+    "summary_de": "",
+    "article_text": "The Automotive Industry Development Centre Eastern Cape (AIDC-EC) says it will invite tyre maker Continental, organised labour, the Department of Trade, Industry and Competition (dtic), the Eastern Cape government, Nelson Mandela Bay municipality, the Industrial Development Corporation and key tyre customers to a meeting within the next 14 days to discuss the imminent closure of the Continental tyre plant in Gqeberha, in the Eastern Cape. The State-owned body says it intends to “lead the work…to develop costed alternatives within 60 days for consideration by the parties”.",
+    "published_at": "2026-11-24T08:12:00+00:00",
+    "sent_at": "2026-12-03T08:34:55.462775+00:00",
+    "message_id": 168,
+    "dedup_keys": [
+      "title:aidc eastern cape seeks urgent talks on continental tyre plant closure",
+      "title_tokens:aidc cape closure eastern plant seeks talks tyre urgent",
+      "url:https://engineeringnews.co.za/article/aidc-eastern-cape-seeks-urgent-talks-on-continental-tyre-plant-closure-2026-11-24"
+    ]
+  },
+  {
+    "article_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/continental-aktie-stoppt-produktion-und-prueft-werksschliessung/70575820",
+    "title": "Continental-Aktie stoppt Produktion und prüft Werksschließung",
+    "source_name": "ad-hoc-news.de",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people",
+      "company"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Continental-Aktie stoppt Produktion und prüft Werksschließung ad-hoc-news.de Continental-Aktie: In Gqeberha ruht die Reifenproduktion, eine Schließung wird geprüft. Rund 950 Job",
+    "summary_de": "",
+    "article_text": "Continental-Aktie: In Gqeberha ruht die Reifenproduktion, eine Schließung wird geprüft. Rund 950 Job",
+    "published_at": "2026-12-02T08:09:43+00:00",
+    "sent_at": "2026-12-03T08:34:59.218043+00:00",
+    "message_id": 169,
+    "dedup_keys": [
+      "title:continental-aktie stoppt produktion und prüft werksschließung",
+      "title_tokens:aktie produktion prüft stoppt werksschließung",
+      "url:https://ad-hoc-news.de/boerse/news/corporate-news/continental-aktie-stoppt-produktion-und-prueft-werksschliessung/70575820"
+    ]
+  },
+  {
+    "article_url": "https://thenational.co.za/news/2026-11-28-continental-plans-to-shut-plant-after-anti-dumping-tariffs-fail-to-stem-illegal-imports/",
+    "title": "Continental plans to shut plant after anti-dumping tariffs fail to stem illegal imports",
+    "source_name": "thenational.co.za",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Continental plans to shut plant after anti-dumping tariffs fail to stem illegal imports thenational.co.za South Africa’s tyre manufacturers produced only about 4 million tyres last year, a figure that has progressively declined from 10 million in 2017, mainly due to the impact of illegally dumped imported tyres, mostly from China . Attempts to block these imports with anti-dumping duties are continually being circumvented. Between 11 million and 13 million tyres are sold annually in South Africa. This is the stark reality behind Continental Tyre South Africa’s shock announcement this week that it is considering closing its Gqeberha m anufacturing plant, which has been making tyres for South Africa since 1947, then under the name General Tire South Africa. The plant has not formally closed yet. The National has established from Continental AG in Germany, the parent company of Continental Tyre South Africa, that production was halted last Friday as part of the annual December shutdown. Product",
+    "summary_de": "",
+    "article_text": "South Africa’s tyre manufacturers produced only about 4 million tyres last year, a figure that has progressively declined from 10 million in 2017, mainly due to the impact of illegally dumped imported tyres, mostly from China . Attempts to block these imports with anti-dumping duties are continually being circumvented. Between 11 million and 13 million tyres are sold annually in South Africa. This is the stark reality behind Continental Tyre South Africa’s shock announcement this week that it is considering closing its Gqeberha m anufacturing plant, which has been making tyres for South Africa since 1947, then under the name General Tire South Africa. The plant has not formally closed yet. The National has established from Continental AG in Germany, the parent company of Continental Tyre South Africa, that production was halted last Friday as part of the annual December shutdown. Product",
+    "published_at": "2026-11-28T14:00:00+00:00",
+    "sent_at": "2026-12-03T08:35:02.136746+00:00",
+    "message_id": 170,
+    "dedup_keys": [
+      "title:continental plans to shut plant after anti-dumping tariffs fail to stem illegal imports",
+      "title_tokens:after anti dumping fail illegal imports plans plant shut stem tariffs",
+      "url:https://thenational.co.za/news/2026-11-28-continental-plans-to-shut-plant-after-anti-dumping-tariffs-fail-to-stem-illegal-imports"
+    ]
+  },
+  {
+    "article_url": "https://africa.businessinsider.com/local/markets/german-tyre-maker-continental-considers-closing-79-year-old-south-african-factory-as/49r0w59",
+    "title": "German tyre maker Continental considers closing nearly 80-year-old South African factory, a year after US rival Goodyear ended 78 years of local production",
+    "source_name": "Business Insider Africa",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [],
+    "event_key": "",
+    "summary": "German tyre maker Continental considers closing nearly 80-year-old South African factory, a year after US rival Goodyear ended 78 years of local production Business Insider Africa Continental AG may close its historic Gqeberha tyre plant in South Africa by 2027, threatening around 950 jobs due to mounting competition and high production costs",
+    "summary_de": "",
+    "article_text": "Continental AG may close its historic Gqeberha tyre plant in South Africa by 2027, threatening around 950 jobs due to mounting competition and high production costs",
+    "published_at": "2026-11-21T09:07:37+00:00",
+    "sent_at": "2026-12-03T08:35:04.758751+00:00",
+    "message_id": 171,
+    "dedup_keys": [
+      "title:german tyre maker continental considers closing nearly 80-year-old south african factory a year after us rival goodyear ended 78 years of local production",
+      "title_tokens:african after closing considers ended factory german goodyear local maker nearly production rival south tyre year years",
+      "url:https://africa.businessinsider.com/local/markets/german-tyre-maker-continental-considers-closing-79-year-old-south-african-factory-as/49r0w59"
+    ]
+  },
+  {
+    "article_url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/continental-considers-shutting-south-africa-tyre-plant-45665",
+    "title": "Continental Considers Shutting South Africa Tyre Plant Amid Import Pressure",
+    "source_name": "ChemAnalyst",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Considers Shutting South Africa Tyre Plant Amid Import Pressure ChemAnalyst Continental AG is considering shutting down its long-established tyre manufacturing facility in Gqeberha, South Africa.",
+    "summary_de": "",
+    "article_text": "Continental AG is considering shutting down its long-established tyre manufacturing facility in Gqeberha, South Africa.",
+    "published_at": "2026-11-30T07:17:12+00:00",
+    "sent_at": "2026-12-03T08:35:06.781348+00:00",
+    "message_id": 172,
+    "dedup_keys": [
+      "title:continental considers shutting south africa tyre plant amid import pressure",
+      "title_tokens:africa amid considers import plant pressure shutting south tyre",
+      "url:https://chemanalyst.com/NewsAndDeals/NewsDetails/continental-considers-shutting-south-africa-tyre-plant-45665"
+    ]
+  },
+  {
+    "article_url": "https://www.africaninsider.com/business/nearly-1-000-jobs-at-risk-as-continental-moves-to-shut-down-sa-tyre-plant/",
+    "title": "Nearly 1 000 jobs at risk as Continental moves to shut down SA tyre plant",
+    "source_name": "African Insider",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [],
+    "event_key": "",
+    "summary": "Nearly 1 000 jobs at risk as Continental moves to shut down SA tyre plant African Insider German tyre manufacturer Continental is considering closing its Gqeberha manufacturing plant, putting approximately 950 jobs at risk in another major blow to South Africa's struggling manufacturing sector.",
+    "summary_de": "",
+    "article_text": "German tyre manufacturer Continental is considering closing its Gqeberha manufacturing plant, putting approximately 950 jobs at risk in another major blow to South Africa's struggling manufacturing sector.",
+    "published_at": "2026-11-21T16:00:23+00:00",
+    "sent_at": "2026-12-03T08:35:16.982894+00:00",
+    "message_id": 173,
+    "dedup_keys": [
+      "title:nearly 1 000 jobs at risk as continental moves to shut down sa tyre plant",
+      "title_tokens:down jobs moves nearly plant risk shut tyre",
+      "url:https://africaninsider.com/business/nearly-1-000-jobs-at-risk-as-continental-moves-to-shut-down-sa-tyre-plant"
+    ]
+  },
+  {
+    "article_url": "https://dailydispatch.co.za/business/2026-11-30-treat-continental-crisis-as-a-red-flag-for-automotive-supply-chain-aa-warns/",
+    "title": "Automotive supply chain at risk as Continental halts Gqeberha tyre plant | Daily Dispatch",
+    "source_name": "Daily Dispatch",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [],
+    "event_key": "",
+    "summary": "Automotive supply chain at risk as Continental halts Gqeberha tyre plant Daily Dispatch The Automobile Association warns that South Africa faces the erosion of its critical vehicle manufacturing base following Continental's decision to halt production at it…",
+    "summary_de": "",
+    "article_text": "The Automobile Association warns that South Africa faces the erosion of its critical vehicle manufacturing base following Continental's decision to halt production at it…",
+    "published_at": "2026-11-30T07:35:47+00:00",
+    "sent_at": "2026-12-03T08:35:18.815967+00:00",
+    "message_id": 174,
+    "dedup_keys": [
+      "title:automotive supply chain at risk as continental halts gqeberha tyre plant daily dispatch",
+      "title_tokens:automotive chain daily dispatch gqeberha halts plant risk supply tyre",
+      "url:https://dailydispatch.co.za/business/2026-11-30-treat-continental-crisis-as-a-red-flag-for-automotive-supply-chain-aa-warns"
+    ]
   }
 ]
