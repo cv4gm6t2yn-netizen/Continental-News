@@ -3851,5 +3851,28 @@
       "title_tokens:biggo finance powers tires volkswagen",
       "url:https://finance.biggo.com/news/c142bc6e-9084-4cf7-9756-0e216943e016"
     ]
+  },
+  {
+    "article_url": "https://www.kalkine.co.in/article/technology/continental-controls-limited-bse531460-signs-master-purchase-agreement-for-autonomous-ground-vehicle-technology-and-indian-manufacturing-rights",
+    "title": "Continental Controls (BSE:531460) Signs Robotics and UGV Technology Agreement",
+    "source_name": "Kalkine India",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Controls (BSE:531460) Signs Robotics and UGV Technology Agreement Kalkine India Continental Controls Limited executed a Master Purchase Agreement on 4 December 2026 to acquire two prototype unmanned ground vehicles with software, technology transfer and Indian manufacturing rights for USD 500,000.",
+    "summary_de": "",
+    "article_text": "Continental Controls Limited executed a Master Purchase Agreement on 4 December 2026 to acquire two prototype unmanned ground vehicles with software, technology transfer and Indian manufacturing rights for USD 500,000.",
+    "published_at": "2026-12-07T10:09:00+00:00",
+    "sent_at": "2026-12-07T18:04:38.442748+00:00",
+    "message_id": 185,
+    "dedup_keys": [
+      "title:continental controls bse 531460 signs robotics and ugv technology agreement",
+      "title_tokens:531460 agreement controls robotics signs technology",
+      "url:https://kalkine.co.in/article/technology/continental-controls-limited-bse531460-signs-master-purchase-agreement-for-autonomous-ground-vehicle-technology-and-indian-manufacturing-rights"
+    ]
   }
 ]
