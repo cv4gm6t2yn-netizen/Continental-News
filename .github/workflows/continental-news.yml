@@ -1,4 +1,4 @@
-name: Continental News Bot v8.4.8 — Fresh Search Fix
+name: Continental News Bot v8.5.0 — Editorial Quality & Official Newsroom
 
 on:
   # Four UTC triggers cover both CET and CEST. The local-time guard below
@@ -13,9 +13,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: continental-news-publication
+  cancel-in-progress: false
+
 jobs:
   continental-news:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Check local schedule before doing any work
         id: schedule
@@ -55,7 +60,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run Continental News Bot v8.4.8
+      - name: Run Continental News Bot v8.5.0
         if: steps.schedule.outputs.run == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
