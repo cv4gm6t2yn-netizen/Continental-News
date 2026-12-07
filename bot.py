@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """
-Continental News Telegram Bot v8.4.9 — Google RSS Diagnostics Fix
+Continental News Telegram Bot v8.5.0 — Editorial Quality & Official Newsroom
 
 Логіка:
 - запуск через GitHub Actions за розкладом;
 - стан Queue/архіву зберігається у JSON-файлах репозиторію та комітується після кожного запуску;
-- пошук новин працює цілодобово;
+- пошук новин виконується під час двох запланованих запусків на день;
 - автоматичний випуск о 09:00 за Europe/Berlin; FORCE_RUN=1 дозволяє ручний запуск у будь-який час;
 - Telegram-архів не очищається;
 - прямі офіційні джерела та RSS мають пріоритет; Google News лише резервний агрегатор;
@@ -86,7 +86,7 @@ MAX_KORBACH_ITEMS_PER_RUN = 2
 MAX_KORBACH_STRATEGIC_ITEMS_PER_RUN = 2
 MAX_TIRE_TECH_ITEMS_PER_RUN = 3
 MAX_QUALITY_ALERT_ITEMS_PER_RUN = 2
-MAX_COMPANY_ITEMS_PER_RUN = 2
+MAX_COMPANY_ITEMS_PER_RUN = 1
 
 # v5.5 test diagnostics: count every news rejection reason so the
 # publication path can be audited without guessing.
@@ -103,7 +103,7 @@ MORNING_LOOKBACK_HOURS = 14
 EVENING_LOOKBACK_HOURS = 9
 MAX_POSTS_PER_RUN = 10
 MAX_POSTS_PER_DAY = 10
-VISUAL_EDITORIAL_VERSION = "v8.4.9"
+VISUAL_EDITORIAL_VERSION = "v8.5.0"
 
 # Manual/initial runs may bypass the 09:00/18:00 publication-time gate.
 FORCE_RUN = os.getenv("FORCE_RUN", "0") == "1"
@@ -232,6 +232,8 @@ OFFICIAL_RSS_FEEDS = [
 # Official German Continental Reifen Stories page. It is HTML, not RSS,
 # therefore we crawl the listing page and then open the individual story.
 CONTINENTAL_REIFEN_STORIES_URL = "https://www.continental-reifen.de/about-us/stories/"
+# Official Continental Tires newsroom (commercial vehicle, product and company news).
+CONTINENTAL_TIRES_NEWSROOM_URL = "https://www.continental-tires.com/us/en/about-us/newsroom/"
 CONTINENTAL_UNERMUEDLICH_URL = "https://www.continental-reifen.de/products/truck/unermuedlich-blog/"
 CONTINENTAL_REIFEN_SITEMAP_URLS = [
     "https://www.continental-reifen.de/sitemap.xml",
@@ -768,7 +770,12 @@ def is_market_roundup(title: str, summary: str = "") -> bool:
         "defect", "defekt", "layoffs", "stellenabbau", "relocation", "verlagerung",
         "quarterly results", "quartalszahlen", "earnings warning", "gewinnwarnung",
     ])
-    if stock_price_hook and not actual_operational_headline:
+    # A stock/share headline carrying a quoted price or percentage movement is
+    # market coverage even if a production keyword is appended as bait.
+    has_quoted_market_price = bool(re.search(r"\b(eur|usd|gbp)\s?\d|€\s?\d|\b\d+(?:[.,]\d+)?\s?%", title_n))
+    if stock_price_hook and (not actual_operational_headline or has_quoted_market_price):
+        return True
+    if has_market_headline and has_quoted_market_price:
         return True
     if has_market_headline and has_market_action:
         # Keep an explicit operational announcement, but not market commentary
@@ -791,11 +798,40 @@ def is_market_roundup(title: str, summary: str = "") -> bool:
     return False
 
 
+def is_financial_only_headline(title: str) -> bool:
+    """Reject finance/IR coverage unless the headline announces an operational event."""
+    t = normalize_text(title)
+    finance_intent = contains_any(t, [
+        "aktie", "aktien", "share price", "shares", "stock", "stocks",
+        "investor relations", "quarterly results", "quarter results",
+        "quartalszahlen", "quarterly earnings", "earnings", "umsatz", "revenue",
+        "ebit", "ebitda", "profit", "gewinn", "dividend", "dividende",
+        "outlook", "forecast", "guidance", "analyst", "kursziel", "rating",
+        "financial results", "finanzergebnis", "geschäftszahlen", "geschaeftszahlen",
+    ])
+    if not finance_intent:
+        return False
+    operational_headline = contains_any(t, [
+        "werk", "factory", "plant", "produktion", "production", "manufacturing",
+        "production line", "produktionslinie", "capacity expansion", "kapazitätsausbau",
+        "kapazitaetsausbau", "investition in das werk", "plant investment",
+        "neuer reifen", "neue reifen", "new tire", "new tyre", "tire launch",
+        "tyre launch", "product launch", "reifenneuheit", "produktneuheit",
+        "stellenabbau", "job cuts", "layoffs", "mitarbeiter", "employees",
+        "betriebsrat", "ig metall", "tarif", "streik", "strike", "schließung",
+        "schliessung", "closure", "shutdown", "verlagerung", "relocation",
+        "rückruf", "rueckruf", "recall", "quality issue", "safety issue",
+    ])
+    return not operational_headline
+
+
 def hard_editorial_exclusion(title: str, summary: str = "", article_url: str = "") -> str:
     if is_wrong_company(title, summary, article_url):
         return "wrong_company_arca_continental"
     if is_market_roundup(title, summary):
         return "stock_market_roundup"
+    if is_financial_only_headline(title):
+        return "financial_only_no_operational_news"
     return ""
 
 
@@ -1127,14 +1163,32 @@ def google_rss_url(query: str, language: str = "de", country: str = "DE") -> str
 
 
 def fetch_google_rss_feed(url: str, label: str = "Google RSS") -> Any:
-    """Fetch Google News RSS via requests so HTTP failures are visible in logs."""
-    response = requests.get(
-        url,
-        headers={**HEADERS, "Accept": "application/rss+xml, application/xml, text/xml, */*"},
-        timeout=REQUEST_TIMEOUT,
-        allow_redirects=True,
-    )
-    response.raise_for_status()
+    """Fetch Google News RSS with bounded retries for 429 and transient 5xx errors."""
+    response = None
+    for attempt in range(3):
+        try:
+            response = requests.get(
+                url,
+                headers={**HEADERS, "Accept": "application/rss+xml, application/xml, text/xml, */*"},
+                timeout=REQUEST_TIMEOUT,
+                allow_redirects=True,
+            )
+            if response.status_code == 429 or response.status_code in {500, 502, 503, 504}:
+                if attempt < 2:
+                    delay = 2 ** (attempt + 1)
+                    print(f"⏳ {label}: HTTP {response.status_code}; retry {attempt + 1}/2 in {delay}s")
+                    time.sleep(delay)
+                    continue
+            response.raise_for_status()
+            break
+        except requests.RequestException:
+            if attempt >= 2:
+                raise
+            delay = 2 ** (attempt + 1)
+            print(f"⏳ {label}: temporary request failure; retry {attempt + 1}/2 in {delay}s")
+            time.sleep(delay)
+    if response is None:
+        raise RuntimeError(f"{label}: no response after retries")
     feed = feedparser.parse(response.content)
     if not getattr(feed, "entries", []):
         body = response.text[:180].replace("\n", " ").replace("\r", " ")
@@ -1175,166 +1229,57 @@ def entry_description(entry: Any) -> str:
 
 
 def build_queries() -> list[tuple[str, str, str, int]]:
-    """German discovery layer.
+    """Focused discovery: Continental plants, production, products and employees only.
 
-    Direct official/RSS sources remain primary. Google News is deliberately
-    broader in v4.0 so important employee-facing stories are not lost because
-    Continental is absent from the headline.
+    Official Continental RSS/newsroom crawlers are primary. Google News is a
+    smaller fallback for independent reporting and local plant coverage.
+    Financial-market and generic company searches are intentionally omitted.
     """
     queries: list[tuple[str, str, str, int]] = []
-
-    primary = [
-        ('"Continental" Korbach', 1350),
-        ('"Korbach" Reifenwerk', 1450),
-        ('"Korbach" Reifenproduktion', 1420),
-        ('"Korbach" Verlagerung Reifen', 1480),
-        ('"Korbach" Stellenabbau Continental', 1460),
-        ('"Korbach" Betriebsrat Reifen', 1420),
-        ('"Continental" Korbach Reifenwerk', 1380),
-        ('"Continental" Korbach Produktion', 1360),
-        ('"Continental" Korbach Mitarbeiter', 1340),
-        ('"Continental" Korbach Betriebsrat', 1360),
-        ('"Continental" Korbach IG Metall', 1360),
-        ('"Continental" Korbach Verlagerung', 1400),
-        ('"Continental" Korbach Schließung OR Schliessung', 1400),
-        ('"Continental" Korbach Investition', 1350),
-        ('"Continental Reifen" Korbach', 1350),
-        ('"Reifenwerk Korbach" Continental', 1350),
-        ('"Continental" Deutschland Werk Produktion', 1080),
-        ('"Continental" Deutschland Stellenabbau', 1100),
-        ('"Continental" Deutschland Verlagerung', 1120),
-        ('"Continental" Deutschland Betriebsrat OR IG Metall', 1080),
-        ('"Continental" Vorstand OR Aufsichtsrat', 1050),
-        ('"Continental" Quartalszahlen OR Umsatz OR Gewinn', 1050),
-        ('"Continental" Reifen Produktion Werk Investition', 1080),
-        ('"Continental" Reifen neue Technologie', 980),
-        ('"Continental" Werk Schließung OR Verlagerung', 1100),
-        ('"Continental" Werk Produktion Fertigung', 1180),
-        ('"Continental" Reifenwerk Produktion Fertigung', 1320),
-        ('"Continental" Reifenwerk Kapazität', 1280),
-        ('"Continental" Reifenwerk Investition', 1280),
-        ('"Continental" Produktionslinie Reifen', 1260),
-        ('"Continental" Produktionskapazität Reifen', 1260),
-        ('"Continental" Großreifen Produktion', 1240),
-        ('"Continental" Reifen Produktion Sensor', 1160),
-        ('"Continental" Reifenwerk Ausbau', 1240),
+    targeted = [
+        # Korbach and German production / workforce
+        ('"Continental" Korbach Reifenwerk Produktion', 1500),
+        ('"Continental" Korbach Reifenproduktion', 1500),
+        ('"Continental" Korbach Verlagerung OR Schließung OR Stellenabbau', 1500),
+        ('"Continental" Korbach Betriebsrat OR IG Metall OR Mitarbeiter', 1450),
+        ('"Reifenwerk Korbach" Continental', 1500),
+        ('"Continental" Deutschland Reifenwerk Produktion Investition', 1350),
+        ('"Continental" Deutschland Produktionslinie Reifen', 1320),
+        ('"Continental" Deutschland Werk Schließung OR Verlagerung', 1380),
+        # Other known Continental tire plants
+        ('"Continental" Lousado OR Puchov OR Otrokovice Reifenwerk', 1180),
+        ('"Continental" Timisoara OR Sarreguemines Reifenwerk', 1160),
+        ('"Continental" Rayong OR Hefei Reifenwerk Produktion', 1160),
+        ('"Continental" Mount Vernon OR Sumter Reifenwerk', 1160),
+        ('"Continental" Gqeberha Reifenproduktion Werk', 1250),
+        # Products and tire technology
+        ('"Continental" neuer Reifen OR neue Reifengeneration', 1200),
+        ('"Continental" tire launch OR tyre launch OR new tire', 1200),
+        ('"Continental" Lkw Reifen Nutzfahrzeugreifen Produkt', 1160),
+        ('"Continental" ContiConnect Sensor Smart Tire', 1150),
+        ('"Continental" Reifen Recycling Material Technologie', 1120),
+        ('"Continental" Reifenportfolio neue Dimensionen', 1120),
+        ('"Continental" Erstausrüstung Reifen Freigabe', 1100),
+        # People / industrial relations only when Continental is explicit
+        ('"Continental" Mitarbeiter Werk Betriebsrat', 1160),
+        ('"Continental" IG Metall Tarifvertrag Werk', 1160),
+        ('"Continental" Streik Kurzarbeit Stellenabbau Werk', 1200),
+        # Trusted local / specialist sources
+        ('site:hna.de Continental Korbach Reifenwerk', 1500),
+        ('site:hessenschau.de Continental Korbach Produktion', 1450),
+        ('site:reifenpresse.de Continental Reifen Produktion', 1220),
+        ('site:tyrepress.com Continental tire factory production', 1180),
+        ('site:automobilwoche.de Continental Reifenwerk Produktion', 1180),
+        # English-language fallback
+        ('Continental Tires factory production plant', 1180),
+        ('Continental tire plant investment manufacturing', 1160),
+        ('Continental tire production capacity factory', 1160),
+        ('Continental new tire product technology launch', 1140),
+        ('Continental workers plant jobs union production', 1140),
     ]
-    for query, priority in primary:
-        queries.append((query, "de", "DE", priority))
-
-    plant_queries = [
-        ('"Continental" Lousado Reifenwerk', 900),
-        ('"Continental" Puchov Reifenwerk', 900),
-        ('"Continental" Otrokovice Reifenwerk', 900),
-        ('"Continental" Timisoara Reifenwerk', 900),
-        ('"Continental" Sarreguemines Reifenwerk', 900),
-        ('"Continental" Rayong Reifenwerk', 920),
-        ('"Continental" Hefei Reifenwerk', 900),
-        ('"Continental" Modipuram Reifenwerk', 900),
-        ('"Continental" Camaçari Reifenwerk', 900),
-        ('"Continental" San Luis Potosi Reifenwerk', 900),
-        ('"Continental" Mount Vernon Reifenwerk', 900),
-        ('"Continental" Sumter Reifenwerk', 900),
-    ]
-    for query, priority in plant_queries:
-        queries.append((query, "de", "DE", priority))
-
-    # Broad Continental / tyre / company-life discovery. These are deliberately
-    # wider than Korbach so the bot can surface interesting company, tyre,
-    # technology, motorsport, sustainability and product stories.
-    broad_queries = [
-        ('"Continental" Reifen', 1030),
-        ('"Continental Reifen" Technologie', 1020),
-        ('"Continental" Reifen Neuheit', 1020),
-        ('"Continental" Reifen Test', 980),
-        ('"Continental" Reifen Innovation', 1010),
-        ('"Continental" Nutzfahrzeugreifen', 1010),
-        ('"Continental" Lkw Reifen', 1000),
-        ('"Continental" Pkw Reifen', 980),
-        ('"Continental" Werksführung', 980),
-        ('"Continental" Werk Mitarbeiter', 1000),
-        ('"Continental" Produktion', 1000),
-        ('"Continental" Werk Investition', 1010),
-        ('"Continental" Nachhaltigkeit', 940),
-        ('"Continental" Elektromobilität Reifen', 960),
-        ('"Continental" Motorsport Reifen', 920),
-        ('"Continental" Truck Reifen', 1000),
-        ('"Continental" Truck Show', 930),
-        ('"Continental" Messe Reifen', 930),
-        ('"Continental" Steinexpo', 1200),
-        ('"Continental" Unermüdlich', 1250),
-        ('"Continental" ContiConnect sensor Reifen', 1110),
-        ('"Continental" smart tire sensor technology', 1090),
-        ('"Continental" "650" tire sizes OR tyre sizes', 1120),
-        ('"Continental" "new trailer tire" OR "new trailer tyre"', 1090),
-        ('"Continental" "Eco HT 5" OR "Eco Generation 5"', 1120),
-        ('"Continental" "SportContact 7 Force" Erstausrüstung', 1080),
-        ('"Continental" tire recycling materials concept', 1060),
-        ('"Continental" large tires manufacturing production', 1110),
-        ('"Continental Reifen" "neue Dimensionen" OR Portfolioerweiterung', 1090),
-        ('"Continental" Korbach Reifenwerk Produktion aktuell', 1460),
-    ]
-    for query, priority in broad_queries:
-        queries.append((query, "de", "DE", priority))
-
-    # Source-oriented searches are useful when Google News has indexed a
-    # German publisher but the publisher's own RSS feed did not expose the item.
-    source_queries = [
-        ('site:reuters.com Continental Germany', 1050),
-        ('site:reuters.com Continental Korbach', 1200),
-        ('site:handelsblatt.com Continental', 1050),
-        ('site:faz.net Continental', 1020),
-        ('site:sueddeutsche.de Continental', 1020),
-        ('site:wiwo.de Continental', 1010),
-        ('site:manager-magazin.de Continental', 1010),
-        ('site:automobilwoche.de Continental', 1040),
-        ('site:hna.de Continental Korbach', 1450),
-        ('site:hna.de Reifenwerk Korbach', 1450),
-        ('site:hna.de Korbach Reifen Produktion', 1400),
-        ('site:reifenpresse.de Continental Korbach', 1260),
-        ('site:reifenpresse.de Continental Reifen Deutschland', 1120),
-        ('site:reifenpresse.de Continental Reifenwerk', 1080),
-        ('site:hessenschau.de Continental Korbach', 1320),
-        ('site:hessenschau.de Korbach Reifen Continental', 1320),
-        ('site:tagesschau.de Continental Reifen', 1040),
-        ('site:tagesschau.de Continental Deutschland', 1040),
-        ('site:automobilwoche.de Continental Reifenwerk', 1060),
-        ('site:automobilwoche.de Continental Produktion', 1060),
-        ('site:profi-werkstatt.net Continental Reifen', 980),
-        ('site:tyrepress.com Continental Korbach', 1080),
-    ]
-    for query, priority in source_queries:
-        queries.append((query, "de", "DE", priority))
-
-    # International discovery fallback. Continental news is frequently
-    # published first in English by tyre, fleet, manufacturing and automotive
-    # media and never appears in the German Google News result set. Keep this
-    # layer compact so it adds coverage without doubling the runtime.
-    international_queries = [
-        ("Continental Tires", 1040),
-        ("Continental tyre", 1020),
-        ("Continental tire technology", 1010),
-        ("Continental tire new product", 1030),
-        ("Continental tire test", 980),
-        ("Continental factory production", 1160),
-        ("Continental tire factory production", 1180),
-        ("Continental tire plant production", 1180),
-        ("Continental manufacturing plant tires", 1160),
-        ("Continental tire production capacity", 1160),
-        ("Continental tire plant investment", 1140),
-        ("Continental large tire production", 1120),
-        ("Continental truck tire production", 1100),
-        ("Continental smart tire production", 1080),
-        ("Continental plant investment", 1010),
-        ("Continental workers jobs restructuring", 1080),
-        ("Continental tire relocation", 1120),
-        ("Continental OEM tires", 980),
-        ("Continental motorsport tires", 940),
-        ("Continental sustainability tires", 940),
-    ]
-    for query, priority in international_queries:
-        queries.append((query, "en", "US", priority))
-
+    for query, priority in targeted:
+        lang, country = ("en", "US") if query.isascii() and any(w in query.lower() for w in ("tire", "tyre", "factory", "plant", "workers", "manufacturing", "capacity")) else ("de", "DE")
+        queries.append((query, lang, country, priority))
     return queries
 
 
@@ -1585,6 +1530,73 @@ def fetch_official_reifen_stories(cutoff: datetime) -> list[dict[str, Any]]:
         time.sleep(0.05)
 
     print(f"   Frische offizielle Reifen-Stories: {len(results)}")
+    return results
+
+
+def fetch_official_tires_newsroom(cutoff: datetime) -> list[dict[str, Any]]:
+    """Discover dated articles directly from Continental Tires' official newsroom."""
+    results: list[dict[str, Any]] = []
+    page_url = CONTINENTAL_TIRES_NEWSROOM_URL
+    print(f"🛞 Official Continental Tires newsroom: {page_url}")
+    try:
+        response = requests.get(page_url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+    except Exception as exc:
+        print(f"⚠️ Official Tires newsroom unavailable: {exc}")
+        return results
+
+    host = hostname_from_url(page_url)
+    seen: set[str] = set()
+    story_cutoff = max(cutoff, datetime.now(timezone.utc) - timedelta(hours=OFFICIAL_CONTENT_MAX_AGE_HOURS))
+    for a in soup.find_all("a", href=True):
+        href = urljoin(response.url, a.get("href", "")).split("#", 1)[0]
+        if hostname_from_url(href) != host:
+            continue
+        path = urlparse(href).path.rstrip("/").lower()
+        if not path or path == urlparse(page_url).path.rstrip("/").lower() or path.endswith((".pdf", ".jpg", ".png")):
+            continue
+        if href in seen:
+            continue
+        title = clean_text(a.get_text(" ", strip=True))
+        if not title or len(title) < 12 or looks_like_bad_title(title):
+            continue
+        context = ""
+        node = a
+        for _ in range(6):
+            node = getattr(node, "parent", None)
+            if node is None:
+                break
+            context = clean_text(node.get_text(" ", strip=True))
+            if re.search(r"20\d{2}[/.-]\d{2}[/.-]\d{2}", context):
+                break
+        date_match = re.search(r"(20\d{2})[/.-](\d{2})[/.-](\d{2})", context)
+        card_dt = None
+        if date_match:
+            try:
+                card_dt = datetime(int(date_match.group(1)), int(date_match.group(2)), int(date_match.group(3)), tzinfo=GERMANY_TZ).astimezone(timezone.utc)
+            except ValueError:
+                card_dt = None
+        # Open the official article to obtain authoritative title, description and date.
+        article_title, article_summary, article_dt = _story_page_metadata(href)
+        dt = article_dt or card_dt
+        title = article_title or title
+        summary = article_summary or context[:1400]
+        if not dt or dt < story_cutoff or looks_like_bad_title(title):
+            continue
+        seen.add(href)
+        results.append({
+            "title": title,
+            "summary": summary,
+            "google_url": href,
+            "source_name": "Continental Tires – Official Newsroom",
+            "published_at": dt.isoformat(),
+            "search_priority": 1950,
+            "found_at": datetime.now(timezone.utc).isoformat(),
+            "direct_source": True,
+        })
+        time.sleep(0.05)
+    print(f"   Fresh official Tires newsroom articles: {len(results)}")
     return results
 
 
@@ -1945,6 +1957,10 @@ def fetch_candidates(cutoff: datetime) -> list[dict[str, Any]]:
 
     # B. Official German tire stories
     for item in fetch_official_reifen_stories(cutoff):
+        found[f"{normalize_text(item['title'])}|{canonical_url(item['google_url'])}"] = item
+
+    # B1.5 Official global Continental Tires newsroom (commercial vehicle / product news).
+    for item in fetch_official_tires_newsroom(cutoff):
         found[f"{normalize_text(item['title'])}|{canonical_url(item['google_url'])}"] = item
 
     # B2. Official Unermüdlich truck/tire blog.
@@ -2535,9 +2551,9 @@ def publication_dedup_keys(item: dict[str, Any]) -> set[str]:
     toks = sorted(title_tokens(title))
     if toks:
         keys.add("title_tokens:" + " ".join(toks))
-    event_key = clean_text(item.get("event_key", "")) or concrete_event_key(item)
-    if event_key:
-        keys.add("event:" + event_key)
+    # Do NOT persist event_key as an exact archive key. A later report about
+    # the same event may contain material new facts; event similarity is handled
+    # by duplicate_decision(), where same event family alone is not a duplicate.
     return keys
 
 def archive_has_exact_publication(item: dict[str, Any], records: list[dict[str, Any]]) -> bool:
