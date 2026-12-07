@@ -3593,5 +3593,263 @@
       "title_tokens:contitech gute haben korbach naht perspektive soll verkauf",
       "url:https://hna.de/lokales/frankenberg/korbach-ort55370/verkauf-von-contitech-naht-korbach-soll-gute-perspektive-haben-94621812.html"
     ]
+  },
+  {
+    "article_url": "https://capetimes.co.za/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis/",
+    "title": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis",
+    "source_name": "Cape Times",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis Cape Times Levi Strauss & Co. is closing its Epping manufacturing facility in Cape Town, affecting about 400 workers. The decision comes as Continental considers ending tyre production in Gqeberha, putting another 950 jobs at risk.",
+    "summary_de": "",
+    "article_text": "Levi Strauss & Co. is closing its Epping manufacturing facility in Cape Town, affecting about 400 workers. The decision comes as Continental considers ending tyre production in Gqeberha, putting another 950 jobs at risk.",
+    "published_at": "2026-12-06T13:00:00+00:00",
+    "sent_at": "2026-12-07T09:58:51.088260+00:00",
+    "message_id": 176,
+    "dedup_keys": [
+      "title:levi's epping closure adds to south africa's manufacturing jobs crisis",
+      "title_tokens:adds africa closure crisis epping jobs levi manufacturing south",
+      "url:https://capetimes.co.za/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis"
+    ]
+  },
+  {
+    "article_url": "https://journalnews.co.za/news/unions-and-business-leaders-push-back-as-section-189a-talks-threaten-the-eastern-capes-last-tyre-plant",
+    "title": "Continental Ponders Gqeberha Plant Closure",
+    "source_name": "Journal News Network",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Continental Ponders Gqeberha Plant Closure Journal News Network Around 950 jobs hang in the balance after German tyre manufacturer Continental announced on 20 November 2026 that it is considering shutting down...",
+    "summary_de": "",
+    "article_text": "Around 950 jobs hang in the balance after German tyre manufacturer Continental announced on 20 November 2026 that it is considering shutting down...",
+    "published_at": "2026-12-02T11:40:35+00:00",
+    "sent_at": "2026-12-07T09:58:57.968879+00:00",
+    "message_id": 177,
+    "dedup_keys": [
+      "title:continental ponders gqeberha plant closure",
+      "title_tokens:closure gqeberha plant ponders",
+      "url:https://journalnews.co.za/news/unions-and-business-leaders-push-back-as-section-189a-talks-threaten-the-eastern-capes-last-tyre-plant"
+    ]
+  },
+  {
+    "article_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/continental-stock-gqeberha-tire-production-halted/70585316",
+    "title": "Continental stock: Gqeberha tire production halted",
+    "source_name": "AD HOC NEWS",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "company"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Continental stock: Gqeberha tire production halted AD HOC NEWS Continental stock is in focus after production halted at the Gqeberha tire plant. A closure review p",
+    "summary_de": "",
+    "article_text": "Continental stock is in focus after production halted at the Gqeberha tire plant. A closure review p",
+    "published_at": "2026-12-02T16:49:33+00:00",
+    "sent_at": "2026-12-07T09:59:01.726703+00:00",
+    "message_id": 178,
+    "dedup_keys": [
+      "title:continental stock gqeberha tire production halted",
+      "title_tokens:gqeberha halted production stock tire",
+      "url:https://ad-hoc-news.de/boerse/news/corporate-news/continental-stock-gqeberha-tire-production-halted/70585316"
+    ]
+  },
+  {
+    "article_url": "https://www.european-rubber-journal.com/article/2100097/orion-mulls-closure-of-south-african-carbon-black-plant",
+    "title": "Orion mulls closure of South African carbon black plant | European Rubber Journal",
+    "source_name": "European Rubber Journal",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Orion mulls closure of South African carbon black plant European Rubber Journal Cites declining domestic tire production, with closure of Goodyear, Continental tire plants",
+    "summary_de": "",
+    "article_text": "Cites declining domestic tire production, with closure of Goodyear, Continental tire plants",
+    "published_at": "2026-12-03T06:49:12+00:00",
+    "sent_at": "2026-12-07T09:59:04.733066+00:00",
+    "message_id": 179,
+    "dedup_keys": [
+      "title:orion mulls closure of south african carbon black plant european rubber journal",
+      "title_tokens:african black carbon closure european journal mulls orion plant rubber south",
+      "url:https://european-rubber-journal.com/article/2100097/orion-mulls-closure-of-south-african-carbon-black-plant"
+    ]
+  },
+  {
+    "article_url": "https://www.automotivemanufacturingsolutions.com/features/continental-and-zf-put-human-judgement-at-the-heart-of-smart-manufacturing/2777969",
+    "title": "Continental and ZF put human judgement at the heart of smart manufacturing",
+    "source_name": "Automotive Manufacturing Solutions",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental and ZF put human judgement at the heart of smart manufacturing Automotive Manufacturing Solutions As automotive manufacturers accelerate the adoption of AI and automation, investing in fundamental manufacturing skills, retaining shopfloor knowledge and involving employees in digital transformation remain critical. Experts from Continental, ZF and Relay discussed how manufacturers can prepare their workforce for technological change at Automotive Manufacturing North America 2026.",
+    "summary_de": "",
+    "article_text": "As automotive manufacturers accelerate the adoption of AI and automation, investing in fundamental manufacturing skills, retaining shopfloor knowledge and involving employees in digital transformation remain critical. Experts from Continental, ZF and Relay discussed how manufacturers can prepare their workforce for technological change at Automotive Manufacturing North America 2026.",
+    "published_at": "2026-12-03T06:00:00+00:00",
+    "sent_at": "2026-12-07T09:59:07.569324+00:00",
+    "message_id": 180,
+    "dedup_keys": [
+      "title:continental and zf put human judgement at the heart of smart manufacturing",
+      "title_tokens:heart human judgement manufacturing smart",
+      "url:https://automotivemanufacturingsolutions.com/features/continental-and-zf-put-human-judgement-at-the-heart-of-smart-manufacturing/2777969"
+    ]
+  },
+  {
+    "article_url": "https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa/",
+    "title": "Levi's closure adds to growing manufacturing jobs crisis in South Africa",
+    "source_name": "IOL",
+    "primary_category": "people",
+    "categories": [
+      "plants",
+      "people"
+    ],
+    "plant": null,
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Levi's closure adds to growing manufacturing jobs crisis in South Africa IOL Manufacturing giants Levi's and Continental AG expect severe job losses as cheap imports clamp on operations.",
+    "summary_de": "",
+    "article_text": "Manufacturing giants Levi's and Continental AG expect severe job losses as cheap imports clamp on operations.",
+    "published_at": "2026-12-05T12:08:51+00:00",
+    "sent_at": "2026-12-07T09:59:09.643768+00:00",
+    "message_id": 181,
+    "dedup_keys": [
+      "title:levi's closure adds to growing manufacturing jobs crisis in south africa",
+      "title_tokens:adds africa closure crisis growing jobs levi manufacturing south",
+      "url:https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa"
+    ]
+  },
+  {
+    "article_url": "https://reifenpresse.de/2026/12/03/continental-will-luecke-im-sortiment-mit-hoosier-racing-tire-reifen-schliessen/",
+    "title": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen",
+    "source_name": "Reifenpresse.de",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen Reifenpresse.de Wenn es einen Reifenhersteller gibt, der mittlerweile synonym für die Essen Motor Show steht, dann ist es sicherlich Continental. Nicht nur, dass der deutsche Hersteller vor Ort seit Langem immer wieder gemeinsam mit renommierten Tuningpartnern auftritt und damit ein Ausrufezeichen hinter seine Akzeptanz als UHP-Reifenanbieter setzt. Continental nutzt diese Plattform gleichsam auch unbeeinträchtigt von Marktbegleitern – neben Continental waren nur drei weitere Reifenhersteller vor Ort – für die eigene Kommunikation in Sachen Reifen, Tuning und Tuningkompetenz.",
+    "summary_de": "",
+    "article_text": "Wenn es einen Reifenhersteller gibt, der mittlerweile synonym für die Essen Motor Show steht, dann ist es sicherlich Continental. Nicht nur, dass der deutsche Hersteller vor Ort seit Langem immer wieder gemeinsam mit renommierten Tuningpartnern auftritt und damit ein Ausrufezeichen hinter seine Akzeptanz als UHP-Reifenanbieter setzt. Continental nutzt diese Plattform gleichsam auch unbeeinträchtigt von Marktbegleitern – neben Continental waren nur drei weitere Reifenhersteller vor Ort – für die eigene Kommunikation in Sachen Reifen, Tuning und Tuningkompetenz.",
+    "published_at": "2026-12-03T10:07:38+00:00",
+    "sent_at": "2026-12-07T09:59:14.756396+00:00",
+    "message_id": 182,
+    "dedup_keys": [
+      "title:continental will lücke im sortiment mit hoosier-racing-tire-reifen schließen",
+      "title_tokens:hoosier lücke racing reifen schließen sortiment tire will",
+      "url:https://reifenpresse.de/2026/12/03/continental-will-luecke-im-sortiment-mit-hoosier-racing-tire-reifen-schliessen"
+    ]
+  },
+  {
+    "article_url": "https://reifenpresse.de/2026/12/07/auch-frauke-wieckberg-verlaesst-vergoelst-geschaeftsfuehrung-neue-doppelspitze/",
+    "title": "Auch Frauke Wieckberg verlässt Vergölst-Geschäftsführung – Neue Doppelspitze",
+    "source_name": "Reifenpresse.de",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [
+      "management"
+    ],
+    "event_key": "",
+    "summary": "Auch Frauke Wieckberg verlässt Vergölst-Geschäftsführung – Neue Doppelspitze Reifenpresse.de Nachdem wir Mitte vergangener Woche exklusiv über Veränderungen in der Geschäftsführung der Vergölst GmbH berichtet hatten, bestätigt die Continental-Handelstochter nun auf Nachfrage der NEUE REIFENZEITUNG, dass sich – neben dem Finanzgeschäftsführer Andreas Exeler – auch Geschäftsführerin Frauke Wieckberg neuen Aufgaben zuwenden und Vergölst verlassen wird.",
+    "summary_de": "",
+    "article_text": "Nachdem wir Mitte vergangener Woche exklusiv über Veränderungen in der Geschäftsführung der Vergölst GmbH berichtet hatten, bestätigt die Continental-Handelstochter nun auf Nachfrage der NEUE REIFENZEITUNG, dass sich – neben dem Finanzgeschäftsführer Andreas Exeler – auch Geschäftsführerin Frauke Wieckberg neuen Aufgaben zuwenden und Vergölst verlassen wird.",
+    "published_at": "2026-12-07T07:00:28+00:00",
+    "sent_at": "2026-12-07T09:59:19.295914+00:00",
+    "message_id": 183,
+    "dedup_keys": [
+      "title:auch frauke wieckberg verlässt vergölst-geschäftsführung neue doppelspitze",
+      "title_tokens:auch doppelspitze frauke geschäftsführung neue vergölst verlässt wieckberg",
+      "url:https://reifenpresse.de/2026/12/07/auch-frauke-wieckberg-verlaesst-vergoelst-geschaeftsfuehrung-neue-doppelspitze"
+    ]
+  },
+  {
+    "article_url": "https://finance.biggo.com/news/c142bc6e-9084-4cf7-9756-0e216943e016",
+    "title": "Continental Tires Powers Volkswagen EV to 1,278 km Run — 7.51 kWh per 100 km — BigGo Finance",
+    "source_name": "BigGo Finance",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tires Powers Volkswagen EV to 1,278 km Run — 7.51 kWh per 100 km BigGo Finance Continental Tires has demonstrated the long-distance efficiency of electric vehicles with low-rolling-resistance tires co-developed with Volkswagen.…",
+    "summary_de": "",
+    "article_text": "Continental Tires has demonstrated the long-distance efficiency of electric vehicles with low-rolling-resistance tires co-developed with Volkswagen.…",
+    "published_at": "2026-12-03T01:57:02+00:00",
+    "sent_at": "2026-12-07T09:59:23.036315+00:00",
+    "message_id": 184,
+    "dedup_keys": [
+      "title:continental tires powers volkswagen ev to 1 278 km run 7 51 kwh per 100 km biggo finance",
+      "title_tokens:biggo finance powers tires volkswagen",
+      "url:https://finance.biggo.com/news/c142bc6e-9084-4cf7-9756-0e216943e016"
+    ]
   }
 ]

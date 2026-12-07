@@ -957,5 +957,68 @@
     "title": "Verkauf von Contitech naht: Korbach soll gute Perspektive haben",
     "primary_category": "plants",
     "sent_at": "2026-12-03T18:10:51.507146+00:00"
+  },
+  {
+    "message_id": 176,
+    "article_url": "https://capetimes.co.za/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis/",
+    "title": "Levi’s Epping closure adds to South Africa’s manufacturing jobs crisis",
+    "primary_category": "plants",
+    "sent_at": "2026-12-07T09:58:51.088260+00:00"
+  },
+  {
+    "message_id": 177,
+    "article_url": "https://journalnews.co.za/news/unions-and-business-leaders-push-back-as-section-189a-talks-threaten-the-eastern-capes-last-tyre-plant",
+    "title": "Continental Ponders Gqeberha Plant Closure",
+    "primary_category": "plants",
+    "sent_at": "2026-12-07T09:58:57.968879+00:00"
+  },
+  {
+    "message_id": 178,
+    "article_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/continental-stock-gqeberha-tire-production-halted/70585316",
+    "title": "Continental stock: Gqeberha tire production halted",
+    "primary_category": "plants",
+    "sent_at": "2026-12-07T09:59:01.726703+00:00"
+  },
+  {
+    "message_id": 179,
+    "article_url": "https://www.european-rubber-journal.com/article/2100097/orion-mulls-closure-of-south-african-carbon-black-plant",
+    "title": "Orion mulls closure of South African carbon black plant | European Rubber Journal",
+    "primary_category": "tires",
+    "sent_at": "2026-12-07T09:59:04.733066+00:00"
+  },
+  {
+    "message_id": 180,
+    "article_url": "https://www.automotivemanufacturingsolutions.com/features/continental-and-zf-put-human-judgement-at-the-heart-of-smart-manufacturing/2777969",
+    "title": "Continental and ZF put human judgement at the heart of smart manufacturing",
+    "primary_category": "company",
+    "sent_at": "2026-12-07T09:59:07.569324+00:00"
+  },
+  {
+    "message_id": 181,
+    "article_url": "https://iol.co.za/business/jobs/2026-12-05-levis-closure-adds-to-growing-manufacturing-jobs-crisis-in-south-africa/",
+    "title": "Levi's closure adds to growing manufacturing jobs crisis in South Africa",
+    "primary_category": "people",
+    "sent_at": "2026-12-07T09:59:09.643768+00:00"
+  },
+  {
+    "message_id": 182,
+    "article_url": "https://reifenpresse.de/2026/12/03/continental-will-luecke-im-sortiment-mit-hoosier-racing-tire-reifen-schliessen/",
+    "title": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen",
+    "primary_category": "tires",
+    "sent_at": "2026-12-07T09:59:14.756396+00:00"
+  },
+  {
+    "message_id": 183,
+    "article_url": "https://reifenpresse.de/2026/12/07/auch-frauke-wieckberg-verlaesst-vergoelst-geschaeftsfuehrung-neue-doppelspitze/",
+    "title": "Auch Frauke Wieckberg verlässt Vergölst-Geschäftsführung – Neue Doppelspitze",
+    "primary_category": "tires",
+    "sent_at": "2026-12-07T09:59:19.295914+00:00"
+  },
+  {
+    "message_id": 184,
+    "article_url": "https://finance.biggo.com/news/c142bc6e-9084-4cf7-9756-0e216943e016",
+    "title": "Continental Tires Powers Volkswagen EV to 1,278 km Run — 7.51 kWh per 100 km — BigGo Finance",
+    "primary_category": "tires",
+    "sent_at": "2026-12-07T09:59:23.036315+00:00"
   }
 ]
