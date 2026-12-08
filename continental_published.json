@@ -3874,5 +3874,245 @@
       "title_tokens:531460 agreement controls robotics signs technology",
       "url:https://kalkine.co.in/article/technology/continental-controls-limited-bse531460-signs-master-purchase-agreement-for-autonomous-ground-vehicle-technology-and-indian-manufacturing-rights"
     ]
+  },
+  {
+    "article_url": "https://www.continental.com/en/press/press-releases/cdp-climate-rating/",
+    "title": "Continental Earns CDP Climate Rating of “A”",
+    "source_name": "Continental",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental has achieved the highest possible score of “A” in the latest climate rating by the independent environmental organization CDP, improving on last year’s “A-” rating. This puts Continental in CDP’s highest category, “Leadership.” The rating reflects, among other factors, the company’s progress in reducing greenhouse gas emissions, its complete phase-out of coal and heavy fuel oil in tire production and its transparent reporting on climate-related risks, opportunities and actions. Greenhouse gas emissions per metric ton of tire production reduced by around 70 percent since 2019",
+    "summary_de": "",
+    "article_text": "Greenhouse gas emissions per metric ton of tire production reduced by around 70 percent since 2019",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "sent_at": "2026-12-08T08:32:27.310167+00:00",
+    "message_id": 186,
+    "dedup_keys": [
+      "title:continental earns cdp climate rating of a",
+      "title_tokens:climate earns rating",
+      "url:https://continental.com/en/press/press-releases/cdp-climate-rating"
+    ]
+  },
+  {
+    "article_url": "https://www.continental.com/de/presse/pressemitteilungen/cdp-klimarating/",
+    "title": "Continental erreicht im CDP-Klimarating die Note „A“",
+    "source_name": "Continental AG",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental erreicht im CDP-Klimarating die Note „A“ Continental AG Reifenproduktion seit 2019 mit rund 70 Prozent weniger Treibhausgasemissionen je Tonne",
+    "summary_de": "",
+    "article_text": "Reifenproduktion seit 2019 mit rund 70 Prozent weniger Treibhausgasemissionen je Tonne",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "sent_at": "2026-12-08T08:32:29.845276+00:00",
+    "message_id": 187,
+    "dedup_keys": [
+      "title:continental erreicht im cdp-klimarating die note a",
+      "title_tokens:erreicht klimarating note",
+      "url:https://continental.com/de/presse/pressemitteilungen/cdp-klimarating"
+    ]
+  },
+  {
+    "article_url": "https://avi-go.com/news/articles/d9ee521a60c0b1c0c66aa04dc534de69",
+    "title": "Continental Aerospace Technologies Acquires Penn Yan Aero, Piston Engine Overhaul Specialist | AviNews",
+    "source_name": "Avi-Go",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [
+      "investment"
+    ],
+    "event_key": "",
+    "summary": "Continental Aerospace Technologies Acquires Penn Yan Aero, Piston Engine Overhaul Specialist Avi-Go The deal shows engine makers moving to own independent overhaul capacity, tying piston-engine aftermarket service for general aviation owners more closely to the original manufacturer's network.",
+    "summary_de": "",
+    "article_text": "The deal shows engine makers moving to own independent overhaul capacity, tying piston-engine aftermarket service for general aviation owners more closely to the original manufacturer's network.",
+    "published_at": "2026-12-07T18:46:05.858000+00:00",
+    "sent_at": "2026-12-08T08:32:36.798878+00:00",
+    "message_id": 188,
+    "dedup_keys": [
+      "title:continental aerospace technologies acquires penn yan aero piston engine overhaul specialist avinews",
+      "title_tokens:acquires aero aerospace avinews engine overhaul penn piston specialist technologies",
+      "url:https://avi-go.com/news/articles/d9ee521a60c0b1c0c66aa04dc534de69"
+    ]
+  },
+  {
+    "article_url": "https://scanx.trade/stock-market-news/companies/continental-controls-signs-500-000-ugv-deal-micropolis-robotics/58031607",
+    "title": "Continental Controls signs $500,000 UGV deal with Micropolis Robotics",
+    "source_name": "scanx.trade",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Controls signs $500,000 UGV deal with Micropolis Robotics scanx.trade Continental Controls Limited executed a Master Purchase Agreement with Micropolis Robotics on December 4, 2026. Total consideration for the deal stands at $500,000, covering two prototype UGVs and software licenses. The company secures exclusive manufacturing and commercialization rights for UGVs in India. Delivery of units is scheduled within three months from the effective date on a DDP Mumbai basis. The agreement includes five years of warranty and comprehensive technology transfer provisions.",
+    "summary_de": "",
+    "article_text": "Continental Controls Limited executed a Master Purchase Agreement with Micropolis Robotics on December 4, 2026. Total consideration for the deal stands at $500,000, covering two prototype UGVs and software licenses. The company secures exclusive manufacturing and commercialization rights for UGVs in India. Delivery of units is scheduled within three months from the effective date on a DDP Mumbai basis. The agreement includes five years of warranty and comprehensive technology transfer provisions.",
+    "published_at": "2026-12-05T15:53:35.877000+00:00",
+    "sent_at": "2026-12-08T08:32:49.731337+00:00",
+    "message_id": 189,
+    "dedup_keys": [
+      "title:continental controls signs 500 000 ugv deal with micropolis robotics",
+      "title_tokens:controls deal micropolis robotics signs with",
+      "url:https://scanx.trade/stock-market-news/companies/continental-controls-signs-500-000-ugv-deal-micropolis-robotics/58031607"
+    ]
+  },
+  {
+    "article_url": "https://dailybeirut.com/en/business/continental-signs-major-oil-pact-in-venezuelas-ayacucho-2-block/",
+    "title": "Continental Signs Ayacucho 2 Oil Pact in Venezuela",
+    "source_name": "Daily Beirut",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [
+      "investment"
+    ],
+    "event_key": "",
+    "summary": "Continental Signs Major Oil Pact in Venezuela's Ayacucho 2 Block Daily Beirut Continental Resources signs a major oil pact for Venezuela's Ayacucho 2 block, committing $6.4 billion in long-term investments to develop the region.",
+    "summary_de": "",
+    "article_text": "Continental Resources signs a major oil pact for Venezuela's Ayacucho 2 block, committing $6.4 billion in long-term investments to develop the region.",
+    "published_at": "2026-12-03T06:52:54.946000+00:00",
+    "sent_at": "2026-12-08T08:32:51.757022+00:00",
+    "message_id": 190,
+    "dedup_keys": [
+      "title:continental signs ayacucho 2 oil pact in venezuela",
+      "title_tokens:ayacucho pact signs venezuela",
+      "url:https://dailybeirut.com/en/business/continental-signs-major-oil-pact-in-venezuelas-ayacucho-2-block"
+    ]
+  },
+  {
+    "article_url": "https://www.ducks.org/newsroom/over-100000-acres-conserved-in-three-years-a-conservation-investment-delivering-continental-impact",
+    "title": "Over 100,000 Acres Conserved in Three Years: A Conservation Investment Delivering Continental Impact",
+    "source_name": "Ducks Unlimited",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [
+      "investment"
+    ],
+    "event_key": "",
+    "summary": "Over 100,000 Acres Conserved in Three Years: A Conservation Investment Delivering Continental Impact Ducks Unlimited Ducks Unlimited (DU) proudly announces that more than 100,000 acres have now been conserved across the Prairie Pothole Region through a landmark $100 million investment made by Cox Enterprises. The success of this focused conservation collaboration will benefit waterfowl, wildlife, working lands, and rural communities for generations to come.",
+    "summary_de": "",
+    "article_text": "Ducks Unlimited (DU) proudly announces that more than 100,000 acres have now been conserved across the Prairie Pothole Region through a landmark $100 million investment made by Cox Enterprises. The success of this focused conservation collaboration will benefit waterfowl, wildlife, working lands, and rural communities for generations to come.",
+    "published_at": "2026-12-02T23:04:21+00:00",
+    "sent_at": "2026-12-08T08:32:54.087168+00:00",
+    "message_id": 191,
+    "dedup_keys": [
+      "title:over 100 000 acres conserved in three years a conservation investment delivering continental impact",
+      "title_tokens:acres conservation conserved delivering impact investment over three years",
+      "url:https://ducks.org/newsroom/over-100000-acres-conserved-in-three-years-a-conservation-investment-delivering-continental-impact"
+    ]
+  },
+  {
+    "article_url": "https://www.mk.co.kr/en/business/12224848",
+    "title": "Continental Tires Help Volkswagen EV Set 7.51 kWh per 100 km Efficiency Record - MK",
+    "source_name": "매일경제",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tires Help Volkswagen EV Set 7.51 kWh per 100 km Efficiency Record 매일경제 Continental Tires demonstrated the long-distance efficiency of electric vehicles with low-rolling-resistance tires it developed with Volkswagen. The company said Dec. 3 that the tires helped Volkswage..",
+    "summary_de": "",
+    "article_text": "Continental Tires demonstrated the long-distance efficiency of electric vehicles with low-rolling-resistance tires it developed with Volkswagen. The company said Dec. 3 that the tires helped Volkswage..",
+    "published_at": "2026-12-03T01:29:03+00:00",
+    "sent_at": "2026-12-08T08:32:56.419668+00:00",
+    "message_id": 192,
+    "dedup_keys": [
+      "title:continental tires help volkswagen ev set 7 51 kwh per 100 km efficiency record - mk",
+      "title_tokens:efficiency help record tires volkswagen",
+      "url:https://mk.co.kr/en/business/12224848"
+    ]
+  },
+  {
+    "article_url": "https://mbiz.heraldcorp.com/article/10958103",
+    "title": "Continental Tire helps Volkswagen electric concept car set world record - The Herald Business",
+    "source_name": "헤럴드경제",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tire helps Volkswagen electric concept car set world record 헤럴드경제 Continental Tire said Thursday it contributed custom concept tire technology to help Volkswagen's electric concept car Mission Efficiency set a world recor",
+    "summary_de": "",
+    "article_text": "Continental Tire said Thursday it contributed custom concept tire technology to help Volkswagen's electric concept car Mission Efficiency set a world recor",
+    "published_at": "2026-12-03T03:51:15+00:00",
+    "sent_at": "2026-12-08T08:33:02.121923+00:00",
+    "message_id": 193,
+    "dedup_keys": [
+      "title:continental tire helps volkswagen electric concept car set world record - the herald business",
+      "title_tokens:business concept electric helps herald record tire volkswagen world",
+      "url:https://mbiz.heraldcorp.com/article/10958103"
+    ]
+  },
+  {
+    "article_url": "https://www.constructionequipment.com/equipment-maintenance-and-repair/article/55422117/continental-sensor-ready-tire-line",
+    "title": "Continental Tires Expands Sensor-Ready Tire Choices",
+    "source_name": "Construction Equipment",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [
+      "management"
+    ],
+    "event_key": "",
+    "summary": "Continental Tires Expands Sensor-Ready Tire Choices Construction Equipment Fleets can buy two more models in two sizes for improved monitoring and lifecycle management.",
+    "summary_de": "",
+    "article_text": "Fleets can buy two more models in two sizes for improved monitoring and lifecycle management.",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "sent_at": "2026-12-08T08:33:04.411491+00:00",
+    "message_id": 194,
+    "dedup_keys": [
+      "title:continental tires expands sensor-ready tire choices",
+      "title_tokens:choices expands ready sensor tire tires",
+      "url:https://constructionequipment.com/equipment-maintenance-and-repair/article/55422117/continental-sensor-ready-tire-line"
+    ]
+  },
+  {
+    "article_url": "https://www.continental.com/de/presse/pressemitteilungen/20261207-continental-dsv/",
+    "title": "Continental wird Partner des Deutschen Skiverbandes",
+    "source_name": "Continental AG",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental wird Partner des Deutschen Skiverbandes Continental AG Continental wird ab der Saison 2026/27 offizieller Partner des Deutschen Skiverbandes (DSV) und Reifenpartner der deutschen Ski-Nationalmannschaften.",
+    "summary_de": "",
+    "article_text": "Continental wird ab der Saison 2026/27 offizieller Partner des Deutschen Skiverbandes (DSV) und Reifenpartner der deutschen Ski-Nationalmannschaften.",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "sent_at": "2026-12-08T08:33:06.719782+00:00",
+    "message_id": 195,
+    "dedup_keys": [
+      "title:continental wird partner des deutschen skiverbandes",
+      "title_tokens:deutschen partner skiverbandes wird",
+      "url:https://continental.com/de/presse/pressemitteilungen/20261207-continental-dsv"
+    ]
   }
 ]
