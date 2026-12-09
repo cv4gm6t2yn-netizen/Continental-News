@@ -103,7 +103,7 @@ MORNING_LOOKBACK_HOURS = 14
 EVENING_LOOKBACK_HOURS = 9
 MAX_POSTS_PER_RUN = 10
 MAX_POSTS_PER_DAY = 10
-VISUAL_EDITORIAL_VERSION = "v8.4.9"
+VISUAL_EDITORIAL_VERSION = "v8.5.0"
 
 # Manual/initial runs may bypass the 09:00/18:00 publication-time gate.
 FORCE_RUN = os.getenv("FORCE_RUN", "0") == "1"
@@ -644,6 +644,16 @@ def source_score(url: str) -> int:
             return score
     return 500
 
+def official_source_tier(url: str) -> int:
+    """Rank first-party Continental sources separately from external reporting."""
+    host = hostname_from_url(url)
+    if domain_matches(host, "continental.com") or domain_matches(host, "continental-tires.com"):
+        return 3  # Corporate press releases / investor relations
+    if domain_matches(host, "continental-reifen.de"):
+        return 2  # Official Continental Reifen editorial/product pages
+    return 0
+
+
 
 def canonical_url(url: str) -> str:
     try:
@@ -717,22 +727,61 @@ def is_stock_market_analysis(title: str, summary: str = "") -> bool:
 
 
 def is_wrong_company(title: str, summary: str = "", article_url: str = "") -> bool:
-    """Hard-reject Arca Continental (the Latin American beverage company), not Continental AG."""
+    """Hard-reject unrelated businesses that share the Continental name."""
     title_text = normalize_text(title)
     host = hostname_from_url(article_url)
     combined = normalize_text(f"{title} {summary}")
-    if re.search(r"\barca[\s-]+continental\b", title_text):
+    if re.search(r"\\barca[\\s-]+continental\\b", title_text):
         return True
     if any(domain_matches(host, d) for d in ("arcacontal.com", "arcacontinental.com")):
         return True
-    # If only the body mentions Arca Continental, reject only when it is the main
-    # company/topic signal and there is no independent Continental AG signal.
-    if re.search(r"\barca[\s-]+continental\b", combined) and not re.search(
-        r"\b(continental ag|continental reifen|continental tires|continental tyres|continental reifen deutschland)\b",
+    # Continental Aerospace Technologies is a separate aerospace business,
+    # not Continental AG's tyre/automotive corporate news stream.
+    if "continental aerospace" in title_text or domain_matches(host, "continental.aero"):
+        return True
+    if re.search(r"\\barca[\\s-]+continental\\b", combined) and not re.search(
+        r"\\b(continental ag|continental reifen|continental tires|continental tyres|continental reifen deutschland)\\b",
         title_text,
     ):
         return True
     return False
+
+
+def is_off_topic_continental_content(title: str, summary: str = "", article_url: str = "") -> bool:
+    """Reject school-sports/promotional/lifestyle filler, including on first-party blogs."""
+    title_n = normalize_text(title)
+    text_n = normalize_text(f"{title} {summary}")
+    host = hostname_from_url(article_url)
+
+    if re.search(r"\\bcontinental\\s+tyres?\\s+schools?\\b", title_n):
+        return True
+    if "continental" in title_n and re.search(
+        r"\\b(schools? cup|school tournament|schools? vase|schools? bowl|championship|sports tournament)\\b",
+        title_n,
+    ):
+        return True
+    if contains_any(title_n, ["gewinnspiel", "giveaway", "christmas giveaway", "weihnachtsgewinnspiel"]):
+        return True
+
+    # The Unermüdlich blog is an official domain, but general driver-lifestyle
+    # tips are not company/product news. Keep concrete product/technology stories.
+    path = urlparse(article_url).path.lower() if article_url else ""
+    if domain_matches(host, "continental-reifen.de") and "/unermuedlich-blog/" in path:
+        lifestyle_terms = [
+            "parkverbot", "fahrverbot", "sonnenbrille", "führerschein",
+            "fahrerlaubnis", "brille", "weihnachtsgeschenk", "winterpause",
+        ]
+        product_or_company_terms = [
+            "premiumcontact", "sportcontact", "allseasoncontact", "ultracontact",
+            "crosscontact", "vancontact", "conticonnect", "reifenneuheit",
+            "reifentechnologie", "reifeninnovation", "product launch",
+            "produktion", "investition", "werk", "recycling", "reifentest",
+        ]
+        if contains_any(title_n, lifestyle_terms) and not contains_any(text_n, product_or_company_terms):
+            return True
+    return False
+
+
 
 
 MARKET_HEADLINE_TERMS = (
@@ -793,10 +842,14 @@ def is_market_roundup(title: str, summary: str = "") -> bool:
 
 def hard_editorial_exclusion(title: str, summary: str = "", article_url: str = "") -> str:
     if is_wrong_company(title, summary, article_url):
-        return "wrong_company_arca_continental"
+        return "wrong_company_or_unrelated_continental_entity"
+    if is_off_topic_continental_content(title, summary, article_url):
+        return "off_topic_sports_promotion_or_lifestyle"
     if is_market_roundup(title, summary):
         return "stock_market_roundup"
     return ""
+
+
 
 
 def relevance_score(title: str, summary: str, article_url: str = "") -> int:
@@ -1915,7 +1968,8 @@ def fetch_candidates(cutoff: datetime) -> list[dict[str, Any]]:
     found: dict[str, dict[str, Any]] = {}
 
     # A. Official Continental corporate RSS
-    for feed_url in OFFICIAL_RSS_FEEDS:
+    for feed_index, feed_url in enumerate(OFFICIAL_RSS_FEEDS):
+        feed_label = "Continental AG – Pressemitteilungen" if feed_index == 0 else "Continental AG – Investor Relations"
         print(f"🔵 Official RSS: {feed_url}")
         try:
             feed = feedparser.parse(feed_url)
@@ -1926,7 +1980,7 @@ def fetch_candidates(cutoff: datetime) -> list[dict[str, Any]]:
             continue
         for entry in feed.entries[:100]:
             dt = parse_entry_datetime(entry)
-            if not dt or dt < cutoff:
+            if dt and dt < cutoff:
                 continue
             title = clean_text(getattr(entry, "title", ""))
             link = getattr(entry, "link", "") or ""
@@ -1938,8 +1992,8 @@ def fetch_candidates(cutoff: datetime) -> list[dict[str, Any]]:
             # relevance decision using the complete article text.
             found[f"{normalize_text(title)}|{canonical_url(link)}"] = {
                 "title": title, "summary": summary, "google_url": link,
-                "source_name": "Continental", "published_at": dt.isoformat(),
-                "search_priority": 1800, "found_at": datetime.now(timezone.utc).isoformat(),
+                "source_name": feed_label, "published_at": dt.isoformat() if dt else "",
+                "search_priority": 2200, "found_at": datetime.now(timezone.utc).isoformat(),
                 "direct_source": True,
             }
 
@@ -2431,10 +2485,12 @@ def classify_item(item: dict[str, Any]) -> dict[str, Any]:
     )
     item["relevance_score"] = relevance
     item["editorial_class"] = item_editorial_class(item)
+    item["official_source_tier"] = official_source_tier(item.get("article_url", ""))
     item["production_bonus"] = production_priority_bonus(item)
     item["priority_score"] = (
         item.get("search_priority", 0)
         + source_score(item.get("article_url", ""))
+        + item["official_source_tier"] * 500
         + plant_priority
         + max(0, relevance)
         + item.get("production_bonus", 0)
@@ -2531,13 +2587,9 @@ def publication_dedup_keys(item: dict[str, Any]) -> set[str]:
     title = normalize_text(clean_headline_source_suffix(item.get("title", "")))
     if title:
         keys.add("title:" + title)
-    # Compact title key tolerates punctuation/source suffix changes.
-    toks = sorted(title_tokens(title))
-    if toks:
-        keys.add("title_tokens:" + " ".join(toks))
-    event_key = clean_text(item.get("event_key", "")) or concrete_event_key(item)
-    if event_key:
-        keys.add("event:" + event_key)
+    # Similar titles and concrete event relationships are checked by
+    # duplicate_decision(); they are not exact archive keys. Token-set or event
+    # keys here incorrectly block distinct follow-up reporting.
     return keys
 
 def archive_has_exact_publication(item: dict[str, Any], records: list[dict[str, Any]]) -> bool:
@@ -3395,13 +3447,38 @@ def select_publication_batch(pending: list[dict[str, Any]], published: list[dict
     def rank(x: dict[str, Any]) -> tuple[int, int, int, str]:
         cls = x.get("editorial_class") or item_editorial_class(x)
         bucket = {"korbach_strategic": 5, "korbach_production": 4, "quality_alert": 3.5, "production": 3, "tire_technology": 2, "company": 1}.get(cls, 1)
-        return (bucket, int(x.get("priority_score", 0) or 0), int(x.get("relevance_score", 0) or 0), x.get("published_at", ""))
+        tier = int(x.get("official_source_tier", official_source_tier(x.get("article_url", ""))))
+        return (bucket, tier, int(x.get("priority_score", 0) or 0), int(x.get("relevance_score", 0) or 0), x.get("published_at", ""))
 
     news.sort(key=rank, reverse=True)
     selected: list[dict[str, Any]] = []
     used: set[str] = set()
 
+    def add_one(item: dict[str, Any]) -> bool:
+        key = canonical_url(item.get("article_url", ""))
+        event_key = clean_text(item.get("event_key", "")) or concrete_event_key(item)
+        if (key and key in used) or (event_key and event_key in used):
+            return False
+        selected.append(item)
+        if key:
+            used.add(key)
+        if event_key:
+            used.add(event_key)
+        return True
+
+    def add_official_tier(tier: int, limit: int) -> None:
+        for item in news:
+            if len(selected) >= MAX_POSTS_PER_RUN or limit <= 0:
+                return
+            actual_tier = int(item.get("official_source_tier", official_source_tier(item.get("article_url", ""))))
+            if actual_tier != tier:
+                continue
+            if add_one(item):
+                limit -= 1
+
     def add_candidates(classes: set[str], limit: int) -> None:
+        # Officially reserved items count toward their editorial category ceiling.
+        limit = max(0, limit - sum(1 for chosen in selected if chosen.get("editorial_class") in classes))
         if limit <= 0 or len(selected) >= MAX_POSTS_PER_RUN:
             return
         for item in news:
@@ -3409,18 +3486,13 @@ def select_publication_batch(pending: list[dict[str, Any]], published: list[dict
                 return
             if item.get("editorial_class") not in classes:
                 continue
-            key = canonical_url(item.get("article_url", ""))
-            event_key = clean_text(item.get("event_key", "")) or concrete_event_key(item)
-            if key and key in used:
-                continue
-            if event_key and event_key in used:
-                continue
-            selected.append(item)
-            if key:
-                used.add(key)
-            if event_key:
-                used.add(event_key)
-            limit -= 1
+            if add_one(item):
+                limit -= 1
+
+    # First-party items already passed relevance/freshness checks. Reserve
+    # one slot for Continental AG corporate news and one for official tyre news.
+    add_official_tier(3, 1)
+    add_official_tier(2, 1)
 
     # Hard category ceilings. These are ceilings, not artificial minimums.
     # Strategic Korbach stories get the highest priority and are still protected
