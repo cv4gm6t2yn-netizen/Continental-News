@@ -4114,5 +4114,145 @@
       "title_tokens:deutschen partner skiverbandes wird",
       "url:https://continental.com/de/presse/pressemitteilungen/20261207-continental-dsv"
     ]
+  },
+  {
+    "article_url": "https://theherald.co.za/opinion/2026-12-09-policies-needed-to-save-jobs-and-create-employment/",
+    "title": "Potential Orion and Continental shutdowns push Eastern Cape auto hub to the brink | The Herald",
+    "source_name": "HeraldLIVE",
+    "primary_category": "people",
+    "categories": [
+      "plants",
+      "people"
+    ],
+    "plant": null,
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Potential Orion and Continental shutdowns push Eastern Cape auto hub to the brink HeraldLIVE Potential factory closures by Orion Engineered Carbons and Continental are threatening Nelson Mandela Bay's automotive heartland, placing thousands of jobs at risk and p…",
+    "summary_de": "",
+    "article_text": "Potential factory closures by Orion Engineered Carbons and Continental are threatening Nelson Mandela Bay's automotive heartland, placing thousands of jobs at risk and p…",
+    "published_at": "2026-12-09T04:21:05+00:00",
+    "sent_at": "2026-12-09T06:45:12.507113+00:00",
+    "message_id": 196,
+    "dedup_keys": [
+      "title:potential orion and continental shutdowns push eastern cape auto hub to the brink the herald",
+      "url:https://theherald.co.za/opinion/2026-12-09-policies-needed-to-save-jobs-and-create-employment"
+    ]
+  },
+  {
+    "article_url": "https://avi-go.com/news/articles/c63dbc5ea0b8107be7bd81f2aa6e4862",
+    "title": "Continental Aerospace Technologies Acquires Western Skyways, Colorado Engine Overhaul Provider | AviNews",
+    "source_name": "Avi-Go",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [
+      "investment"
+    ],
+    "event_key": "",
+    "summary": "Continental Aerospace Technologies Acquires Western Skyways, Colorado Engine Overhaul Provider Avi-Go Engine makers buying independent overhaul shops shows how piston-aircraft support is consolidating, bringing overhaul capacity for installed-base engines under OEM ownership and shifting where owners can have that work done.",
+    "summary_de": "",
+    "article_text": "Engine makers buying independent overhaul shops shows how piston-aircraft support is consolidating, bringing overhaul capacity for installed-base engines under OEM ownership and shifting where owners can have that work done.",
+    "published_at": "2026-11-30T18:13:02.089000+00:00",
+    "sent_at": "2026-12-09T06:45:17.794141+00:00",
+    "message_id": 197,
+    "dedup_keys": [
+      "title:continental aerospace technologies acquires western skyways colorado engine overhaul provider avinews",
+      "url:https://avi-go.com/news/articles/c63dbc5ea0b8107be7bd81f2aa6e4862"
+    ]
+  },
+  {
+    "article_url": "https://www.plataformamedia.com/en/2026/11/27/continental-puts-crosscontact-a-t%C2%B2-to-the-test-across-three-countries-with-explorer-mike-horn/",
+    "title": "Continental Puts CrossContact A/T² to the Test Across Three Countries with Explorer Mike Horn",
+    "source_name": "Plataforma Media",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Puts CrossContact A/T² to the Test Across Three Countries with Explorer Mike Horn Plataforma Media SHANGHAI, Nov. 27, 2026 /PRNewswire/ — Continental APAC has partnered with world-renowned explorer Mike Horn to demonstrate the capabilities of its newly launched all-terrain tyre CrossContact A/T² across Australia, Malaysia and Thailand. Featured in Continental APAC’s latest campaign, The Unpredictable , the three-country journey sees Horn navigate challenging terrain and changing conditions, highlighting the tyre’s durability, adaptability and exceptional wet performance, qualities that complement his adventurous spirit and experience in exploring some of the world’s most demanding environments. Explorer Mike Horn behind the wheel during his journey with Continental’s CrossContact A/T² With 30 years of exploration behind him, Horn has built a reputation for navigating extreme environments, from swimming the Amazon River to crossing Antarctica solo. His experience preparing for and adap",
+    "summary_de": "",
+    "article_text": "SHANGHAI, Nov. 27, 2026 /PRNewswire/ — Continental APAC has partnered with world-renowned explorer Mike Horn to demonstrate the capabilities of its newly launched all-terrain tyre CrossContact A/T² across Australia, Malaysia and Thailand. Featured in Continental APAC’s latest campaign, The Unpredictable , the three-country journey sees Horn navigate challenging terrain and changing conditions, highlighting the tyre’s durability, adaptability and exceptional wet performance, qualities that complement his adventurous spirit and experience in exploring some of the world’s most demanding environments. Explorer Mike Horn behind the wheel during his journey with Continental’s CrossContact A/T² With 30 years of exploration behind him, Horn has built a reputation for navigating extreme environments, from swimming the Amazon River to crossing Antarctica solo. His experience preparing for and adap",
+    "published_at": "2026-11-27T01:30:00+00:00",
+    "sent_at": "2026-12-09T06:45:21.299131+00:00",
+    "message_id": 198,
+    "dedup_keys": [
+      "title:continental puts crosscontact a t² to the test across three countries with explorer mike horn",
+      "url:https://plataformamedia.com/en/2026/11/27/continental-puts-crosscontact-a-t%C2%B2-to-the-test-across-three-countries-with-explorer-mike-horn"
+    ]
+  },
+  {
+    "article_url": "https://nextgenlive.com/news/the-continental-tyres-schools-vase-and-bowl-the-regional-semi-finals",
+    "title": "The Continental Tyres Schools Vase and Bowl | the Regional Semi-Finals",
+    "source_name": "nextgenlive.com",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "The Continental Tyres Schools Vase and Bowl | the Regional Semi-Finals nextgenlive.com Following a fascinating round of regional semi finals in the U18 Continental Tyres Schools Vase and Bowl, the draws for the regional finals are taking...",
+    "summary_de": "",
+    "article_text": "Following a fascinating round of regional semi finals in the U18 Continental Tyres Schools Vase and Bowl, the draws for the regional finals are taking...",
+    "published_at": "2026-12-01T14:35:00+00:00",
+    "sent_at": "2026-12-09T06:45:29.052437+00:00",
+    "message_id": 199,
+    "dedup_keys": [
+      "title:the continental tyres schools vase and bowl the regional semi-finals",
+      "url:https://nextgenlive.com/news/the-continental-tyres-schools-vase-and-bowl-the-regional-semi-finals"
+    ]
+  },
+  {
+    "article_url": "https://nextgenlive.com/news/the-continental-tyres-u18-schools-vase-round-4-preview",
+    "title": "The Continental Tyres U18 Schools Vase: Round 4 Preview",
+    "source_name": "nextgenlive.com",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "The Continental Tyres U18 Schools Vase: Round 4 Preview nextgenlive.com The Continental Tyres U18 Schools Vase reaches the regional semi-finals this week, with schools across the country battling for a place in the fifth...",
+    "summary_de": "",
+    "article_text": "The Continental Tyres U18 Schools Vase reaches the regional semi-finals this week, with schools across the country battling for a place in the fifth...",
+    "published_at": "2026-11-24T13:15:00+00:00",
+    "sent_at": "2026-12-09T06:45:37.246604+00:00",
+    "message_id": 200,
+    "dedup_keys": [
+      "title:the continental tyres u18 schools vase round 4 preview",
+      "url:https://nextgenlive.com/news/the-continental-tyres-u18-schools-vase-round-4-preview"
+    ]
+  },
+  {
+    "article_url": "https://reifenpresse.de/2026/12/08/branche-unter-druck-continental-bietet-antworten-beim-lkw-presseabend/",
+    "title": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend",
+    "source_name": "Reifenpresse.de",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [
+      "management"
+    ],
+    "event_key": "",
+    "summary": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend Reifenpresse.de Die Transport- und Logistikbranche steht unter massivem wirtschaftlichem Druck. Beim Continental-Lkw-Presseabend des deutschen Reifenersatzgeschäftes vergangene Woche in Hannover umriss Mirco Brodthage, Leiter des entsprechenden Bereichs bei dem Hersteller in Deutschland, die Lage des Güterverkehrs – und zeigte auf, welchen Beitrag ein konsequentes Reifenmanagement für Wirtschaftlichkeit, Sicherheit und Ressourcenschonung leisten kann. Für Speditionen und Logistikdienstleister lautet die tägliche Kernfrage, wie sich der Betrieb wirtschaftlich organisieren lässt, ohne Abstriche bei Sicherheit und Zuverlässigkeit zu machen – eine Frage, auf die Continental Antworten parat hat.",
+    "summary_de": "",
+    "article_text": "Die Transport- und Logistikbranche steht unter massivem wirtschaftlichem Druck. Beim Continental-Lkw-Presseabend des deutschen Reifenersatzgeschäftes vergangene Woche in Hannover umriss Mirco Brodthage, Leiter des entsprechenden Bereichs bei dem Hersteller in Deutschland, die Lage des Güterverkehrs – und zeigte auf, welchen Beitrag ein konsequentes Reifenmanagement für Wirtschaftlichkeit, Sicherheit und Ressourcenschonung leisten kann. Für Speditionen und Logistikdienstleister lautet die tägliche Kernfrage, wie sich der Betrieb wirtschaftlich organisieren lässt, ohne Abstriche bei Sicherheit und Zuverlässigkeit zu machen – eine Frage, auf die Continental Antworten parat hat.",
+    "published_at": "2026-12-08T07:54:38+00:00",
+    "sent_at": "2026-12-09T06:45:42.150270+00:00",
+    "message_id": 201,
+    "dedup_keys": [
+      "title:branche unter druck continental bietet antworten beim lkw-presseabend",
+      "url:https://reifenpresse.de/2026/12/08/branche-unter-druck-continental-bietet-antworten-beim-lkw-presseabend"
+    ]
   }
 ]
