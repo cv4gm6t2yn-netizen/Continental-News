@@ -4346,5 +4346,153 @@
       "title:mehrere conti-reifenlinien für bmws neuen i3 freigegeben",
       "url:https://reifenpresse.de/2026/12/09/mehrere-conti-reifenlinien-fuer-bmws-neuen-i3-freigegeben"
     ]
+  },
+  {
+    "article_url": "https://fm.co.za/features/2026-12-09-continental-closure-a-blowout-for-south-african-tyre-manufacturing/",
+    "title": "Continental closure a blowout for South African tyre manufacturing | Financial Mail",
+    "source_name": "Financial Mail",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "people"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Continental closure a blowout for South African tyre manufacturing Financial Mail Continental’s impending closure of its Gqeberha plant is about more than 950 lost jobs; it’s a devastating blow to families and the Eastern Cape’s industrial base At least one Continental shopfloor worker is dumbfounded at the retrenchment process playing out at the Eastern Cape tyre manufacturer. “Imagine arriving at work on a Friday morning only to be met by closed gates manned from inside by heavily armed security company personnel, with some milling around the company parking lot,” he tells the FM. The 45-year-old has worked at Continental for close to 10 years. On November 20, he was among the 950 workers at the company’s Gqeberha tyre manufacturing plant to receive a section 189 notice, warning of the possible retrenchment of workers and imminent shutdown of the plant, which has operated since 1947.",
+    "summary_de": "",
+    "article_text": "Continental’s impending closure of its Gqeberha plant is about more than 950 lost jobs; it’s a devastating blow to families and the Eastern Cape’s industrial base At least one Continental shopfloor worker is dumbfounded at the retrenchment process playing out at the Eastern Cape tyre manufacturer. “Imagine arriving at work on a Friday morning only to be met by closed gates manned from inside by heavily armed security company personnel, with some milling around the company parking lot,” he tells the FM. The 45-year-old has worked at Continental for close to 10 years. On November 20, he was among the 950 workers at the company’s Gqeberha tyre manufacturing plant to receive a section 189 notice, warning of the possible retrenchment of workers and imminent shutdown of the plant, which has operated since 1947.",
+    "published_at": "2026-12-09T23:00:00+00:00",
+    "sent_at": "2026-12-10T17:35:47.685925+00:00",
+    "message_id": 206,
+    "dedup_keys": [
+      "title:continental closure a blowout for south african tyre manufacturing financial mail",
+      "url:https://fm.co.za/features/2026-12-09-continental-closure-a-blowout-for-south-african-tyre-manufacturing"
+    ]
+  },
+  {
+    "article_url": "https://wisevoter.com/world/us/2026/12/09/pentagon-fortress-base-self-sufficiency-plan",
+    "title": "Pentagon Unveils FORTRESS Plan Requiring 90-Day Self-Sufficiency for Continental U.S. Bases",
+    "source_name": "Wisevoter",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Pentagon Unveils FORTRESS Plan Requiring 90-Day Self-Sufficiency for Continental U.S. Bases Wisevoter The Pentagon has not released a cost estimate or timeline for the initiative, which folds in an existing commercial manufacturing program.",
+    "summary_de": "",
+    "article_text": "The Pentagon has not released a cost estimate or timeline for the initiative, which folds in an existing commercial manufacturing program.",
+    "published_at": "2026-12-09T17:31:49+00:00",
+    "sent_at": "2026-12-10T17:35:50.433056+00:00",
+    "message_id": 207,
+    "dedup_keys": [
+      "title:pentagon unveils fortress plan requiring 90-day self-sufficiency for continental u s bases",
+      "url:https://isevoter.com/world/us/2026/12/09/pentagon-fortress-base-self-sufficiency-plan"
+    ]
+  },
+  {
+    "article_url": "https://www.tractionnews.com/continental-bmw-i3-original-equipment-procontact-gx-us/",
+    "title": "Continental Tires Fitted to New BMW i3, GX All-Season for US | Traction News",
+    "source_name": "Traction News",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tires Fitted to New BMW i3, GX All-Season for US Traction News Continental has OE approvals for the new BMW i3, including the ProContact GX all-season tire approved for the U.S. market only.",
+    "summary_de": "",
+    "article_text": "Continental has OE approvals for the new BMW i3, including the ProContact GX all-season tire approved for the U.S. market only.",
+    "published_at": "2026-12-10T00:47:04.904000+00:00",
+    "sent_at": "2026-12-10T17:35:54.099114+00:00",
+    "message_id": 208,
+    "dedup_keys": [
+      "title:continental tires fitted to new bmw i3 gx all-season for us traction news",
+      "url:https://tractionnews.com/continental-bmw-i3-original-equipment-procontact-gx-us"
+    ]
+  },
+  {
+    "article_url": "https://www.tyrepress.com/2026/12/continental-gains-multiple-oe-approvals-for-new-bmw-i3/",
+    "title": "Continental gains multiple OE approvals for new BMW i3 - Tyrepress",
+    "source_name": "Tyrepress",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental gains multiple OE approvals for new BMW i3 Tyrepress Continental has secured original equipment (OE) approvals for ten tyre specifications across four product lines for the new BMW i3. Approved factory fitments for the all-electric model include SportContact 7 and EcoContact 7 summer tyres and, for the US market, ProContact GX all-season tyres. BMW has also approved Continental’s WinterContact 8 S for winter driving. All ten tyre specifications carry the Extra Load (XL) designation and BMW’s star homologation marking.",
+    "summary_de": "",
+    "article_text": "Continental has secured original equipment (OE) approvals for ten tyre specifications across four product lines for the new BMW i3. Approved factory fitments for the all-electric model include SportContact 7 and EcoContact 7 summer tyres and, for the US market, ProContact GX all-season tyres. BMW has also approved Continental’s WinterContact 8 S for winter driving. All ten tyre specifications carry the Extra Load (XL) designation and BMW’s star homologation marking.",
+    "published_at": "2026-12-09T14:57:06+00:00",
+    "sent_at": "2026-12-10T17:35:56.030032+00:00",
+    "message_id": 209,
+    "dedup_keys": [
+      "title:continental gains multiple oe approvals for new bmw i3 - tyrepress",
+      "url:https://tyrepress.com/2026/12/continental-gains-multiple-oe-approvals-for-new-bmw-i3"
+    ]
+  },
+  {
+    "article_url": "https://nextgenlive.com/news/continental-tyres-schools-cup-u18-qf-draws-a-stunning-last-16",
+    "title": "Continental Tyres Schools Cup: U18 QF Draws | A Stunning Last 16",
+    "source_name": "nextgenlive.com",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tyres Schools Cup: U18 QF Draws | A Stunning Last 16 nextgenlive.com continental tyres schools cup, u18 cup, u18 plate, quarter finals, Radley College, Whitgift, Northampton school for boys, harrow, st Ambrose college",
+    "summary_de": "",
+    "article_text": "continental tyres schools cup, u18 cup, u18 plate, quarter finals, Radley College, Whitgift, Northampton school for boys, harrow, st Ambrose college",
+    "published_at": "2026-11-30T11:28:00+00:00",
+    "sent_at": "2026-12-10T17:36:13.837910+00:00",
+    "message_id": 210,
+    "dedup_keys": [
+      "title:continental tyres schools cup u18 qf draws a stunning last 16",
+      "url:https://nextgenlive.com/news/continental-tyres-schools-cup-u18-qf-draws-a-stunning-last-16"
+    ]
+  },
+  {
+    "article_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/continental-aktie-erhaelt-bmw-freigaben-fuer-neuen-i3/70662386",
+    "title": "Continental-Aktie erhält BMW-Freigaben für neuen i3",
+    "source_name": "ad-hoc-news.de",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental-Aktie erhält BMW-Freigaben für neuen i3 ad-hoc-news.de Continental-Aktie erhält Erstausrüstungsfreigaben für mehrere Reifenlinien des neuen BMW i3. BMW emp",
+    "summary_de": "",
+    "article_text": "Continental-Aktie erhält Erstausrüstungsfreigaben für mehrere Reifenlinien des neuen BMW i3. BMW emp",
+    "published_at": "2026-12-10T08:31:00+00:00",
+    "sent_at": "2026-12-10T17:36:16.702968+00:00",
+    "message_id": 211,
+    "dedup_keys": [
+      "title:continental-aktie erhält bmw-freigaben für neuen i3",
+      "url:https://ad-hoc-news.de/boerse/news/corporate-news/continental-aktie-erhaelt-bmw-freigaben-fuer-neuen-i3/70662386"
+    ]
   }
 ]
