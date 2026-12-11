@@ -4563,5 +4563,64 @@
       "title:continental terra competition gravel tires review",
       "url:https://roadbikerider.com/terra-competition-gravel-tires"
     ]
+  },
+  {
+    "article_url": "https://wisevoter.com/world/za/2026/12/11/parliament-dtic-briefing-tyre-plant-closures",
+    "title": "Parliament Seeks DTIC Briefing as Tyre Plant Closures Deepen Manufacturing Decline",
+    "source_name": "Wisevoter",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Parliament Seeks DTIC Briefing as Tyre Plant Closures Deepen Manufacturing Decline Wisevoter Orion Engineered Carbons is considering ceasing manufacturing at its Gqeberha plant after Goodyear's Kariega closure and Continental's exit.",
+    "summary_de": "",
+    "article_text": "Orion Engineered Carbons is considering ceasing manufacturing at its Gqeberha plant after Goodyear's Kariega closure and Continental's exit.",
+    "published_at": "2026-12-11T10:04:14+00:00",
+    "sent_at": "2026-12-11T17:30:25.406776+00:00",
+    "message_id": 224,
+    "dedup_keys": [
+      "title:parliament seeks dtic briefing as tyre plant closures deepen manufacturing decline",
+      "url:https://isevoter.com/world/za/2026/12/11/parliament-dtic-briefing-tyre-plant-closures"
+    ]
+  },
+  {
+    "article_url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/continental-stock-bmw-approves-four-tire-lines-for-new-i3/70660580",
+    "title": "Continental stock: BMW approves four tire lines for new i3",
+    "source_name": "ad-hoc-news.de",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental stock: BMW approves four tire lines for new i3 ad-hoc-news.de Continental stock is in focus after BMW approved tire lines for its new electric i3. The factory-fit",
+    "summary_de": "",
+    "article_text": "Continental stock is in focus after BMW approved tire lines for its new electric i3. The factory-fit",
+    "published_at": "2026-12-09T16:18:06+00:00",
+    "sent_at": "2026-12-11T17:30:28.300054+00:00",
+    "message_id": 225,
+    "dedup_keys": [
+      "title:continental stock bmw approves four tire lines for new i3",
+      "url:https://ad-hoc-news.de/boerse/news/corporate-news/continental-stock-bmw-approves-four-tire-lines-for-new-i3/70660580"
+    ]
   }
 ]
