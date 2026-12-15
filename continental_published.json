@@ -4667,5 +4667,84 @@
       "title:continental secures oe tire approvals for new bmw i3",
       "url:https://themachinemaker.com/news/continental-secures-oe-tire-approvals-for-new-bmw-i3"
     ]
+  },
+  {
+    "article_url": "https://theherald.co.za/opinion/columnists/2026-12-15-when-bay-celebration-and-plant-closure-share-the-same-road/",
+    "title": "Why Volkswagen's milestone and Continental's closure expose South Africa's shallow industrial policy | The Herald",
+    "source_name": "HeraldLIVE",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Gqeberha",
+      "country": "South Africa",
+      "country_de": "Südafrika",
+      "flag": "🇿🇦",
+      "priority": 250,
+      "aliases": [
+        "gqeberha",
+        "port elizabeth"
+      ]
+    },
+    "event_families": [
+      "closure_stop"
+    ],
+    "event_key": "",
+    "summary": "Why Volkswagen's milestone and Continental's closure expose South Africa's shallow industrial policy HeraldLIVE As Volkswagen marks 75 years in Kariega, the looming closure of Continental's tyre factory in Gqeberha exposes critical vulnerabilities in South Africa's shallow automot…",
+    "summary_de": "",
+    "article_text": "As Volkswagen marks 75 years in Kariega, the looming closure of Continental's tyre factory in Gqeberha exposes critical vulnerabilities in South Africa's shallow automot…",
+    "published_at": "2026-12-15T08:15:52+00:00",
+    "sent_at": "2026-12-15T09:04:13.111662+00:00",
+    "message_id": 238,
+    "dedup_keys": [
+      "title:why volkswagen's milestone and continental's closure expose south africa's shallow industrial policy the herald",
+      "url:https://theherald.co.za/opinion/columnists/2026-12-15-when-bay-celebration-and-plant-closure-share-the-same-road"
+    ]
+  },
+  {
+    "article_url": "https://www.mk.co.kr/en/business/12234367",
+    "title": "“High-Load Capability, Noise Reduction” ... Continental AG Supplies Tires for the Mercedes-AMG Electric CLA - MK",
+    "source_name": "매일경제",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "“High-Load Capability, Noise Reduction” ... Continental AG Supplies Tires for the Mercedes-AMG Electric CLA 매일경제 Continental Tires announced on the 15th that it will supply its ultra-high-performance (UHP) SportContact 7 tires as original equipment (OE) for Mercedes-AMG’s new high-performance electric vehicle, t..",
+    "summary_de": "",
+    "article_text": "Continental Tires announced on the 15th that it will supply its ultra-high-performance (UHP) SportContact 7 tires as original equipment (OE) for Mercedes-AMG’s new high-performance electric vehicle, t..",
+    "published_at": "2026-12-15T00:49:01+00:00",
+    "sent_at": "2026-12-15T09:04:18.400267+00:00",
+    "message_id": 239,
+    "dedup_keys": [
+      "title:high-load capability noise reduction continental ag supplies tires for the mercedes-amg electric cla - mk",
+      "url:https://mk.co.kr/en/business/12234367"
+    ]
+  },
+  {
+    "article_url": "https://en.fnnews.com/news/202612150948220045",
+    "title": "Continental Supplies Ultra-High-Performance Tires for Mercedes-AMG's High-Performance Electric CLA",
+    "source_name": "파이낸셜뉴스",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Supplies Ultra-High-Performance Tires for Mercedes-AMG's High-Performance Electric CLA 파이낸셜뉴스 Continental Tires' SportContact 7 is supplied as original-equipment tires for Mercedes-AMG's new high-performance electric CLA. (Photo provided by Continental Tires) [Financial News] Continental Tires will supply ultra-high-performance tires for Mer",
+    "summary_de": "",
+    "article_text": "Continental Tires' SportContact 7 is supplied as original-equipment tires for Mercedes-AMG's new high-performance electric CLA. (Photo provided by Continental Tires) [Financial News] Continental Tires will supply ultra-high-performance tires for Mer",
+    "published_at": "2026-12-15T01:01:31+00:00",
+    "sent_at": "2026-12-15T09:04:21.244388+00:00",
+    "message_id": 240,
+    "dedup_keys": [
+      "title:continental supplies ultra-high-performance tires for mercedes-amg's high-performance electric cla",
+      "url:https://en.fnnews.com/news/202612150948220045"
+    ]
   }
 ]
