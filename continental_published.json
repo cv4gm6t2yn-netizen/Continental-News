@@ -4746,5 +4746,94 @@
       "title:continental supplies ultra-high-performance tires for mercedes-amg's high-performance electric cla",
       "url:https://en.fnnews.com/news/202612150948220045"
     ]
+  },
+  {
+    "article_url": "https://traktuell.at/news/continental-reifenproduktion-kohle-schweroel-klimaschutz/",
+    "title": "TRAKTUELL | Continental: Reifenproduktion ohne Kohle und Schweröl",
+    "source_name": "Traktuell",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental: Reifenproduktion ohne Kohle und Schweröl Traktuell Seit Jänner 2026 verzichtet Continental in sämtlichen Reifenwerken auf den Einsatz von Kohle und Schweröl. Gegenüber 2019 konnte der Hersteller die…",
+    "summary_de": "",
+    "article_text": "Seit Jänner 2026 verzichtet Continental in sämtlichen Reifenwerken auf den Einsatz von Kohle und Schweröl. Gegenüber 2019 konnte der Hersteller die…",
+    "published_at": "2026-12-14T15:00:00+00:00",
+    "sent_at": "2026-12-15T17:28:44.600879+00:00",
+    "message_id": 241,
+    "dedup_keys": [
+      "title:traktuell continental reifenproduktion ohne kohle und schweröl",
+      "url:https://traktuell.at/news/continental-reifenproduktion-kohle-schweroel-klimaschutz"
+    ]
+  },
+  {
+    "article_url": "https://mbiz.heraldcorp.com/article/10969580",
+    "title": "Continental Tire to supply SportContact 7 tires for Mercedes-AMG CLA - The Herald Business",
+    "source_name": "헤럴드경제",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Tire to supply SportContact 7 tires for Mercedes-AMG CLA 헤럴드경제 Continental Tire announced Tuesday that it will supply its SportContact 7 as the original equipment (OE) tire for the new Mercedes-AMG CLA, the brand's all",
+    "summary_de": "",
+    "article_text": "Continental Tire announced Tuesday that it will supply its SportContact 7 as the original equipment (OE) tire for the new Mercedes-AMG CLA, the brand's all",
+    "published_at": "2026-12-15T00:56:21+00:00",
+    "sent_at": "2026-12-15T17:28:49.154810+00:00",
+    "message_id": 242,
+    "dedup_keys": [
+      "title:continental tire to supply sportcontact 7 tires for mercedes-amg cla - the herald business",
+      "url:https://mbiz.heraldcorp.com/article/10969580"
+    ]
+  },
+  {
+    "article_url": "https://finance.biggo.com/news/2b4e45f1-d44d-44ee-8250-49cafc30c26c",
+    "title": "Continental to Supply 'SportContact 7' Original Equipment Tires for Mercedes-AMG Electric CLA — BigGo Finance",
+    "source_name": "BigGo Finance",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental to Supply 'SportContact 7' Original Equipment Tires for Mercedes-AMG Electric CLA BigGo Finance Continental Tire will supply its ultra-high-performance 'SportContact 7' tire as original equipment for Mercedes-AMG's new high-performance electric…",
+    "summary_de": "",
+    "article_text": "Continental Tire will supply its ultra-high-performance 'SportContact 7' tire as original equipment for Mercedes-AMG's new high-performance electric…",
+    "published_at": "2026-12-15T01:26:31+00:00",
+    "sent_at": "2026-12-15T17:28:54.034828+00:00",
+    "message_id": 243,
+    "dedup_keys": [
+      "title:continental to supply 'sportcontact 7' original equipment tires for mercedes-amg electric cla biggo finance",
+      "url:https://finance.biggo.com/news/2b4e45f1-d44d-44ee-8250-49cafc30c26c"
+    ]
+  },
+  {
+    "article_url": "https://www.passionateinmarketing.com/factory-fitted-with-continental-tires-the-new-bmw-i3/",
+    "title": "Continental Wins BMW i3 Original Equipment Tire Approvals",
+    "source_name": "Passionate In Marketing",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Wins BMW i3 Original Equipment Tire Approvals Passionate In Marketing Continental secures BMW i3 tire approvals across performance, efficiency, all-season and winter categories for enhanced driving safety.",
+    "summary_de": "",
+    "article_text": "Continental secures BMW i3 tire approvals across performance, efficiency, all-season and winter categories for enhanced driving safety.",
+    "published_at": "2026-12-14T10:05:44+00:00",
+    "sent_at": "2026-12-15T17:28:58.474438+00:00",
+    "message_id": 244,
+    "dedup_keys": [
+      "title:continental wins bmw i3 original equipment tire approvals",
+      "url:https://passionateinmarketing.com/factory-fitted-with-continental-tires-the-new-bmw-i3"
+    ]
   }
 ]
