@@ -4885,5 +4885,62 @@
       "title:der neue škoda epiq fährt ab werk auf continental-reifen",
       "url:https://continental.com/de/presse/pressemitteilungen/oe-skoda-epiq"
     ]
+  },
+  {
+    "article_url": "https://www.moderntiredealer.com/suppliers/news/55425714/continental-uses-ai-to-train-plant-employees",
+    "title": "Continental Uses AI to Train Plant Employees",
+    "source_name": "Modern Tire Dealer",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires",
+      "company"
+    ],
+    "plant": {
+      "city": "Mount Vernon",
+      "country": "USA",
+      "country_de": "USA",
+      "flag": "🇺🇸",
+      "priority": 250,
+      "aliases": [
+        "mount vernon illinois",
+        "mount vernon il"
+      ]
+    },
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Uses AI to Train Plant Employees Modern Tire Dealer Continental Tire the Americas LLC is using artificial intelligence to provide employees at its Mount Vernon, Ill., plant with training and troubleshooting guidance.",
+    "summary_de": "",
+    "article_text": "Continental Tire the Americas LLC is using artificial intelligence to provide employees at its Mount Vernon, Ill., plant with training and troubleshooting guidance.",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "sent_at": "2026-12-17T17:34:29.368724+00:00",
+    "message_id": 252,
+    "dedup_keys": [
+      "title:continental uses ai to train plant employees",
+      "url:https://moderntiredealer.com/suppliers/news/55425714/continental-uses-ai-to-train-plant-employees"
+    ]
+  },
+  {
+    "article_url": "https://www.tyrepress.com/2026/12/continental-oe-on-new-skoda-epiq/",
+    "title": "Continental OE on new Škoda Epiq - Tyrepress",
+    "source_name": "Tyrepress",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental OE on new Škoda Epiq Tyrepress Continental has received original-equipment approval for the new Škoda Epiq. The all-electric compact SUV from the Czech automotive manufacturer comes factory-fitted with the EcoContact 7, available in 17-, 18- and 19-inch sizes.",
+    "summary_de": "",
+    "article_text": "Continental has received original-equipment approval for the new Škoda Epiq. The all-electric compact SUV from the Czech automotive manufacturer comes factory-fitted with the EcoContact 7, available in 17-, 18- and 19-inch sizes.",
+    "published_at": "2026-12-17T11:16:01+00:00",
+    "sent_at": "2026-12-17T17:34:31.453171+00:00",
+    "message_id": 253,
+    "dedup_keys": [
+      "title:continental oe on new škoda epiq - tyrepress",
+      "url:https://tyrepress.com/2026/12/continental-oe-on-new-skoda-epiq"
+    ]
   }
 ]
