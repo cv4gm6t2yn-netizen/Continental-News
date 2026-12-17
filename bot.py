@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Continental News Telegram Bot v8.4.9 — Google RSS Diagnostics Fix
+Continental News Telegram Bot v8.6.0 — Cross-language dedup + official/Korbach focus
 
 Логіка:
 - запуск через GitHub Actions за розкладом;
@@ -72,7 +72,7 @@ CRITICAL_NEWS_MAX_AGE_HOURS = 24 * 7
 KORBACH_STRATEGIC_MAX_AGE_HOURS = 24 * 60
 OFFICIAL_CONTENT_MAX_AGE_HOURS = 24 * 14
 STRATEGIC_TOPIC_LOOKBACK_HOURS = 24 * 90
-STORIES_LOOKBACK_HOURS = 336
+STORIES_LOOKBACK_HOURS = 720
 PENDING_MAX_AGE_HOURS = 24 * 7
 PENDING_MIN_RELEVANCE = 45
 PRODUCTION_MIN_RELEVANCE = 35
@@ -103,7 +103,7 @@ MORNING_LOOKBACK_HOURS = 14
 EVENING_LOOKBACK_HOURS = 9
 MAX_POSTS_PER_RUN = 10
 MAX_POSTS_PER_DAY = 10
-VISUAL_EDITORIAL_VERSION = "v8.5.0"
+VISUAL_EDITORIAL_VERSION = "v8.6.0"
 
 # Manual/initial runs may bypass the 09:00/18:00 publication-time gate.
 FORCE_RUN = os.getenv("FORCE_RUN", "0") == "1"
@@ -731,7 +731,7 @@ def is_wrong_company(title: str, summary: str = "", article_url: str = "") -> bo
     title_text = normalize_text(title)
     host = hostname_from_url(article_url)
     combined = normalize_text(f"{title} {summary}")
-    if re.search(r"\\barca[\\s-]+continental\\b", title_text):
+    if re.search(r"\barca[\\s-]+continental\\b", title_text):
         return True
     if any(domain_matches(host, d) for d in ("arcacontal.com", "arcacontinental.com")):
         return True
@@ -739,8 +739,13 @@ def is_wrong_company(title: str, summary: str = "", article_url: str = "") -> bo
     # not Continental AG's tyre/automotive corporate news stream.
     if "continental aerospace" in title_text or domain_matches(host, "continental.aero"):
         return True
-    if re.search(r"\\barca[\\s-]+continental\\b", combined) and not re.search(
-        r"\\b(continental ag|continental reifen|continental tires|continental tyres|continental reifen deutschland)\\b",
+    # The Continental name is also used by unrelated sports, hospitality and
+    # aviation entities. Do not accept those merely because a tyre keyword is
+    # present in a broad RSS snippet.
+    if re.search(r"\bcontinental\s+(airlines?|airways|hotel|hotels|cup|championship|league)\b", title_text):
+        return True
+    if re.search(r"\barca[\\s-]+continental\\b", combined) and not re.search(
+        r"\b(continental ag|continental reifen|continental tires|continental tyres|continental reifen deutschland)\\b",
         title_text,
     ):
         return True
@@ -753,15 +758,20 @@ def is_off_topic_continental_content(title: str, summary: str = "", article_url:
     text_n = normalize_text(f"{title} {summary}")
     host = hostname_from_url(article_url)
 
-    if re.search(r"\\bcontinental\\s+tyres?\\s+schools?\\b", title_n):
+    if re.search(r"\bcontinental\\s+tyres?\\s+schools?\\b", title_n):
         return True
     if "continental" in title_n and re.search(
-        r"\\b(schools? cup|school tournament|schools? vase|schools? bowl|championship|sports tournament)\\b",
+        r"\b(schools? cup|school tournament|schools? vase|schools? bowl|championship|sports tournament)\\b",
         title_n,
     ):
         return True
     if contains_any(title_n, ["gewinnspiel", "giveaway", "christmas giveaway", "weihnachtsgewinnspiel"]):
         return True
+    if re.search(r"\b(continental\s+)?(schools? cup|school tournament|schools? vase|schools? bowl)\b", title_n):
+        return True
+    if contains_any(title_n, ["continental sponsoring", "continental sponsor", "continental football", "continental soccer"]):
+        if not contains_any(text_n, ["reifen", "tire", "tyre", "produktion", "manufacturing", "continental ag"]):
+            return True
 
     # The Unermüdlich blog is an official domain, but general driver-lifestyle
     # tips are not company/product news. Keep concrete product/technology stories.
@@ -1328,6 +1338,21 @@ def build_queries() -> list[tuple[str, str, str, int]]:
         ('"Continental" Korbach Reifenwerk Produktion aktuell', 1460),
     ]
     for query, priority in broad_queries:
+        queries.append((query, "de", "DE", priority))
+
+    # Search Continental's own web properties as a second official discovery
+    # layer. Direct RSS remains primary; these queries catch press pages and
+    # product stories omitted from the feeds.
+    official_queries = [
+        ('site:continental.com/en/press/ Continental', 1780),
+        ('site:continental.com/en/press/ tire OR tyre OR Reifen', 1780),
+        ('site:continental.com "Korbach" Werk OR Produktion', 1850),
+        ('site:continental-tires.com Continental tire technology', 1740),
+        ('site:continental-reifen.de/about-us/stories/ Continental', 1740),
+        ('site:continental-reifen.de/products/ Reifen Neuheit OR Technologie', 1720),
+        ('site:continental-reifen.de "Korbach"', 1850),
+    ]
+    for query, priority in official_queries:
         queries.append((query, "de", "DE", priority))
 
     # Source-oriented searches are useful when Google News has indexed a
@@ -2612,6 +2637,10 @@ def duplicate_decision(item: dict[str, Any], records: list[dict[str, Any]]) -> t
     best_score = 0.0
     for record in records:
         record_keys = publication_dedup_keys(record)
+        item_event = clean_text(item.get("event_key", "")) or concrete_event_key(item)
+        record_event = clean_text(record.get("event_key", "")) or concrete_event_key(record)
+        if item_event and item_event == record_event and item_event.startswith("product:oem-fitment:"):
+            return True, "same_cross_language_oem_fitment_event", 1.0
         if item_keys & record_keys:
             if url and canonical_url(record.get("article_url", "")) == url:
                 return True, "same_url", 1.0
@@ -3020,6 +3049,15 @@ def concrete_event_key(item: dict[str, Any]) -> str:
             return "korbach:closure"
         if contains_any(text, ("stellenabbau", "jobs affected", "layoffs", "arbeitsplätze", "arbeitsplaetze", "personalabbau")):
             return "korbach:workforce"
+    # Cross-language OEM fitment reports often use completely different
+    # headlines (e.g. "factory-fitted" vs. "ab Werk"). Treat reports about
+    # the same vehicle/model fitment as one event across publishers/languages.
+    if re.search(r"\bskoda\s+epiq\b", text) and contains_any(text, (
+        "factory-fitted", "factory fitted", "ab werk", "erstausrüstung",
+        "erstausruestung", "original equipment", "oe fitment", "oe-approved",
+    )):
+        return "product:oem-fitment:skoda-epiq"
+
     # Operational/editorial events that frequently appear under different
     # headlines on several trade-media sites. These must collapse to one event.
     if contains_any(text, ("crosscontact a/t2", "crosscontact at2", "crosscontact a t2")):
@@ -3489,16 +3527,18 @@ def select_publication_batch(pending: list[dict[str, Any]], published: list[dict
             if add_one(item):
                 limit -= 1
 
-    # First-party items already passed relevance/freshness checks. Reserve
-    # one slot for Continental AG corporate news and one for official tyre news.
-    add_official_tier(3, 1)
-    add_official_tier(2, 1)
-
-    # Hard category ceilings. These are ceilings, not artificial minimums.
-    # Strategic Korbach stories get the highest priority and are still protected
-    # by canonical URL/event duplicate checks, so the 60-day window cannot spam.
+    # Korbach first: local production and strategic plant news are the channel's
+    # most important employee-facing coverage and must not be crowded out.
     add_candidates({"korbach_strategic"}, MAX_KORBACH_STRATEGIC_ITEMS_PER_RUN)
     add_candidates({"korbach_production"}, MAX_KORBACH_ITEMS_PER_RUN)
+
+    # Then reserve up to two first-party corporate and two official tyre slots.
+    # These are upper limits, not filler: only eligible, fresh official stories
+    # that pass all editorial gates are selected.
+    add_official_tier(3, 2)
+    add_official_tier(2, 2)
+
+    # Hard category ceilings. These are ceilings, not artificial minimums.
     add_candidates({"quality_alert"}, MAX_QUALITY_ALERT_ITEMS_PER_RUN)
     add_candidates({"production"}, max(0, MAX_PRODUCTION_ITEMS_PER_RUN - len([x for x in selected if x.get("editorial_class") == "korbach_production"])))
     add_candidates({"tire_technology"}, MAX_TIRE_TECH_ITEMS_PER_RUN)
@@ -3544,7 +3584,7 @@ def main() -> None:
     cutoff = now_utc - timedelta(hours=lookback_hours)
 
     print("=" * 78)
-    print(f"🟢 CONTINENTAL NEWS BOT {VISUAL_EDITORIAL_VERSION} — EDITORIAL QUALITY FIX")
+    print(f"🟢 CONTINENTAL NEWS BOT {VISUAL_EDITORIAL_VERSION} — CROSS-LANGUAGE DEDUP + OFFICIAL/KORBACH FOCUS")
     print("=" * 78)
     print(f"🇩🇪 Zeit in Deutschland: {now_de:%Y-%m-%d %H:%M:%S}")
     print(f"🔎 Discovery: letzte {lookback_hours} Stunden | Veröffentlichung: 48h normal / 14 Tage Produkt-Technologie / 7 Tage Werk-Investition / 7 Tage kritisch/Korbach | Reifen-Stories: {STORIES_LOOKBACK_HOURS} Stunden")
@@ -3688,7 +3728,8 @@ def main() -> None:
 
             action = "Quelle ersetzt" if replaced else "In Warteschlange"
             print(
-                f"📥 {action}: {item['title'][:120]} | Relevanz {item.get('relevance_score', 0)}"
+                f"📥 {action}: {item['title'][:120]} | Relevanz {item.get('relevance_score', 0)} | "
+            f"Event={item.get('event_key') or concrete_event_key(item) or '-'}"
             )
 
         except Exception as exc:
