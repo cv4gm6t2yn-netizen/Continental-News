@@ -4964,5 +4964,27 @@
       "title:continental ag con share price today live chart and news",
       "url:https://techgraph.co/stock-market/quote/con-de"
     ]
+  },
+  {
+    "article_url": "https://www.continental-tires.com/ch/de/products/car/tires/premiumcontact-7/?pogSegment1MappingDTacs=passenger_car",
+    "title": "PremiumContact 7 | Sommerreifen von Continental",
+    "source_name": "Continental Tires",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "PremiumContact 7 | Sommerreifen von Continental Continental Tires Erleben Sie sicheres Fahrverhalten auf nassen und trockenen Straßen – dank des anpassungsfähigen Laufflächenprofils.",
+    "summary_de": "",
+    "article_text": "Erleben Sie sicheres Fahrverhalten auf nassen und trockenen Straßen – dank des anpassungsfähigen Laufflächenprofils.",
+    "published_at": "2026-12-18T11:25:10+00:00",
+    "sent_at": "2026-12-19T08:40:07.695385+00:00",
+    "message_id": 255,
+    "dedup_keys": [
+      "title:premiumcontact 7 sommerreifen von continental",
+      "url:https://continental-tires.com/ch/de/products/car/tires/premiumcontact-7"
+    ]
   }
 ]
