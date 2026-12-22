@@ -5077,5 +5077,49 @@
       "title:continental tire to supply oe tires for volkswagen's id cross electric suv - the herald business",
       "url:https://mbiz.heraldcorp.com/article/10976776"
     ]
+  },
+  {
+    "article_url": "https://avi-go.com/news/articles/678742de306dd20c75fca4f76da2e4f0?lang=de",
+    "title": "IAI erhält Freigabe für V2500-Turbinennabenprüfungen, AerFin erweitert Bestand an 737 MAX, Continental kauft Penn Yan Aero | AviNews",
+    "source_name": "Avi-Go",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "IAI erhält Freigabe für V2500-Turbinennabenprüfungen, AerFin erweitert Bestand an 737 MAX, Continental kauft Penn Yan Aero Avi-Go Die Wartung konzentriert sich zunehmend auf weniger, dafür größere Anbieter, die Prüfungen, Ersatzmaterial und Triebwerksüberholungen aus einer Hand anbieten. Damit sinkt die Zahl der externen Werkstätten, von denen Betreiber abhängen.",
+    "summary_de": "",
+    "article_text": "Die Wartung konzentriert sich zunehmend auf weniger, dafür größere Anbieter, die Prüfungen, Ersatzmaterial und Triebwerksüberholungen aus einer Hand anbieten. Damit sinkt die Zahl der externen Werkstätten, von denen Betreiber abhängen.",
+    "published_at": "2026-12-22T04:37:19.183000+00:00",
+    "sent_at": "2026-12-22T17:42:29.218487+00:00",
+    "message_id": 268,
+    "dedup_keys": [
+      "title:iai erhält freigabe für v2500-turbinennabenprüfungen aerfin erweitert bestand an 737 max continental kauft penn yan aero avinews",
+      "url:https://avi-go.com/news/articles/678742de306dd20c75fca4f76da2e4f0"
+    ]
+  },
+  {
+    "article_url": "https://www.tirereview.com/continental-tires-winter-traction/",
+    "title": "How These Continental Tires Deliver Winter Traction",
+    "source_name": "Tire Review Magazine",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "How Do These Three Continental Tires Handle Winter Weather? Tire Review Magazine These three Continental tires use distinct tread and compound technologies to help maintain winter traction on snowy roads.",
+    "summary_de": "",
+    "article_text": "These three Continental tires use distinct tread and compound technologies to help maintain winter traction on snowy roads.",
+    "published_at": "2026-12-21T13:00:00+00:00",
+    "sent_at": "2026-12-22T17:42:31.591710+00:00",
+    "message_id": 269,
+    "dedup_keys": [
+      "title:how these continental tires deliver winter traction",
+      "url:https://tirereview.com/continental-tires-winter-traction"
+    ]
   }
 ]
