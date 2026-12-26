@@ -5199,5 +5199,28 @@
       "title:škoda epiq electric suv to get continental ecocontact 7 tyres as standard",
       "url:https://bwautoworld.com/article/koda-epiq-electric-suv-to-get-continental-ecocontact-7-tyres-as-standard-639346"
     ]
+  },
+  {
+    "article_url": "https://www.ntg24.de/Continental-vor-2027-Weniger-Konzern-mehr-Rendite-26122026-CT-Aktien",
+    "title": "Continental entdeckt die Stärke des Reifengeschäfts",
+    "source_name": "NTG24",
+    "primary_category": "tires",
+    "categories": [
+      "tires",
+      "company"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental entdeckt die Stärke des Reifengeschäfts NTG24 Der Hannoveraner Konzern geht mit einer erhöhten Ergebnisprognose in den Jahreswechsel – doch steigende Rohstoffkosten und der ContiTech-Verkauf bleiben zentrale Themen",
+    "summary_de": "",
+    "article_text": "Der Hannoveraner Konzern geht mit einer erhöhten Ergebnisprognose in den Jahreswechsel – doch steigende Rohstoffkosten und der ContiTech-Verkauf bleiben zentrale Themen",
+    "published_at": "2026-12-26T13:20:28+00:00",
+    "sent_at": "2026-12-26T17:29:27.014891+00:00",
+    "message_id": 273,
+    "dedup_keys": [
+      "title:continental entdeckt die stärke des reifengeschäfts",
+      "url:https://ntg24.de/Continental-vor-2027-Weniger-Konzern-mehr-Rendite-26122026-CT-Aktien"
+    ]
   }
 ]
