@@ -5143,5 +5143,61 @@
       "title:continental tires to supply volkswagen id cross with original-equipment tires",
       "url:https://en.fnnews.com/news/202612220952362508"
     ]
+  },
+  {
+    "article_url": "https://www.morningsentinel.com/news/new-mv-welcome-sign-will-feature-continental-tire-2140af85",
+    "title": "New MV welcome sign will feature Continental Tire",
+    "source_name": "Centralia Sentinel",
+    "primary_category": "plants",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": {
+      "city": "Mount Vernon",
+      "country": "USA",
+      "country_de": "USA",
+      "flag": "🇺🇸",
+      "priority": 250,
+      "aliases": [
+        "mount vernon illinois",
+        "mount vernon il"
+      ]
+    },
+    "event_families": [],
+    "event_key": "",
+    "summary": "New MV welcome sign will feature Continental Tire Centralia Sentinel Mount Vernon will add a $57,247 welcome sign near the I-57/I-64 interchange recognizing Continental Tire, after City Council approved a lease for the site.",
+    "summary_de": "",
+    "article_text": "Mount Vernon will add a $57,247 welcome sign near the I-57/I-64 interchange recognizing Continental Tire, after City Council approved a lease for the site.",
+    "published_at": "2026-12-23T22:44:26.003000+00:00",
+    "sent_at": "2026-12-26T08:41:28.550189+00:00",
+    "message_id": 271,
+    "dedup_keys": [
+      "title:new mv welcome sign will feature continental tire",
+      "url:https://morningsentinel.com/news/new-mv-welcome-sign-will-feature-continental-tire-2140af85"
+    ]
+  },
+  {
+    "article_url": "https://bwautoworld.com/article/koda-epiq-electric-suv-to-get-continental-ecocontact-7-tyres-as-standard-639346",
+    "title": "Škoda Epiq Electric SUV To Get Continental EcoContact 7 Tyres As Standard",
+    "source_name": "BW Auto World",
+    "primary_category": "tires",
+    "categories": [
+      "plants",
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Škoda Epiq Electric SUV To Get Continental EcoContact 7 Tyres As Standard BW Auto World Continental has received original equipment (OE) approval to supply tyres for the upcoming Škoda Epiq electric compact SUV. The model will be factory-fitted with Continental EcoContact 7 tyres in 17-, 18- and 19-inch sizes.The approved tyre sizes are 225/55 R17 97T FR, 225/50 R18 95V and 225/45 R19 92T FR. The approval covers multiple countries, although Continental has not specified the markets.The EcoContact 7 uses Continental's Smart Energy Casing technology, which employs materials in the tyre carcass, inner layer and sidewall to reduce internal friction and rolling resistance. The tyre also features an Aerodimple structure on its sidewall, designed to reduce air turbulence.Another feature is the Silent Pattern tread design, which uses tuned spacing and angles between tread blocks to reduce road noise, particularly at frequencies commonly generated during urban driving.Continental sa",
+    "summary_de": "",
+    "article_text": "Continental has received original equipment (OE) approval to supply tyres for the upcoming Škoda Epiq electric compact SUV. The model will be factory-fitted with Continental EcoContact 7 tyres in 17-, 18- and 19-inch sizes.The approved tyre sizes are 225/55 R17 97T FR, 225/50 R18 95V and 225/45 R19 92T FR. The approval covers multiple countries, although Continental has not specified the markets.The EcoContact 7 uses Continental's Smart Energy Casing technology, which employs materials in the tyre carcass, inner layer and sidewall to reduce internal friction and rolling resistance. The tyre also features an Aerodimple structure on its sidewall, designed to reduce air turbulence.Another feature is the Silent Pattern tread design, which uses tuned spacing and angles between tread blocks to reduce road noise, particularly at frequencies commonly generated during urban driving.Continental sa",
+    "published_at": "2026-12-22T04:44:22+00:00",
+    "sent_at": "2026-12-26T08:41:32.587954+00:00",
+    "message_id": 272,
+    "dedup_keys": [
+      "title:škoda epiq electric suv to get continental ecocontact 7 tyres as standard",
+      "url:https://bwautoworld.com/article/koda-epiq-electric-suv-to-get-continental-ecocontact-7-tyres-as-standard-639346"
+    ]
   }
 ]
