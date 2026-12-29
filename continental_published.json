@@ -5245,5 +5245,49 @@
       "title:škoda epiq fährt ab werk auf continental-reifen auto wirtschaft",
       "url:https://auto-wirtschaft.ch/news/skoda-epiq-fahrt-ab-werk-auf-continental-reifen"
     ]
+  },
+  {
+    "article_url": "https://www.motorbiscuit.com/metalworks-cut-the-b-pillar-off-a-1963-lincoln-continental-and-91000-have-watched/",
+    "title": "MetalWorks Cut the B-Pillar Off a 1963 Lincoln Continental, and 91,000 Have Watched",
+    "source_name": "MotorBiscuit",
+    "primary_category": "company",
+    "categories": [
+      "plants"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "MetalWorks Cut the B-Pillar Off a 1963 Lincoln Continental, and 91,000 Have Watched MotorBiscuit The 1963 Lincoln Continental was never meant to look like this. When it left the factory, it was a four-door luxury sedan with a distinctive boxy design",
+    "summary_de": "",
+    "article_text": "The 1963 Lincoln Continental was never meant to look like this. When it left the factory, it was a four-door luxury sedan with a distinctive boxy design",
+    "published_at": "2026-12-28T21:40:00+00:00",
+    "sent_at": "2026-12-29T08:54:12.046129+00:00",
+    "message_id": 280,
+    "dedup_keys": [
+      "title:metalworks cut the b-pillar off a 1963 lincoln continental and 91 000 have watched",
+      "url:https://motorbiscuit.com/metalworks-cut-the-b-pillar-off-a-1963-lincoln-continental-and-91000-have-watched"
+    ]
+  },
+  {
+    "article_url": "https://www.nationthailand.com/pr-news/40075190",
+    "title": "Continental Turns Contact into Connection with the Launch of THE CONTACT CLUB",
+    "source_name": "Nation Thailand",
+    "primary_category": "tires",
+    "categories": [
+      "tires"
+    ],
+    "plant": null,
+    "event_families": [],
+    "event_key": "",
+    "summary": "Continental Turns Contact into Connection with the Launch of THE CONTACT CLUB Nation Thailand Tyre maker Continental launched The Contact Club, a community for drivers in Thailand, with a 5km run through Bangkok’s Sathorn district on December 12, 2026.",
+    "summary_de": "",
+    "article_text": "Tyre maker Continental launched The Contact Club, a community for drivers in Thailand, with a 5km run through Bangkok’s Sathorn district on December 12, 2026.",
+    "published_at": "2026-12-29T04:19:00+00:00",
+    "sent_at": "2026-12-29T08:54:15.591245+00:00",
+    "message_id": 281,
+    "dedup_keys": [
+      "title:continental turns contact into connection with the launch of the contact club",
+      "url:https://nationthailand.com/pr-news/40075190"
+    ]
   }
 ]
